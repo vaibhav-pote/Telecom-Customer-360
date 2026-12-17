@@ -1,0 +1,5 @@
+run_id,stage_name,start_time,end_time,duration_seconds,status,error_message
+13f5a178,Bronze Ingestion,2026-12-12T17:09:38,2026-12-12T17:09:41,3.7,SUCCESS,
+13f5a178,Bronze to Silver Transformation,2026-12-12T17:09:41,2026-12-12T17:09:43,1.44,SUCCESS,
+13f5a178,Build Customer 360,2026-12-12T17:09:43,2026-12-12T17:09:45,2.05,SUCCESS,
+13f5a178,Churn Analysis,2026-12-12T17:09:45,2026-12-12T17:09:46,1.24,SUCCESS,

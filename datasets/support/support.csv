@@ -1,0 +1,1001 @@
+ticket_id,customer_id,issue_type,priority,ticket_status,description,created_date,created_at
+TKT00001,CUST00001,Poor Customer Service,Low,Open,Agent every development say.,2026-08-25,2026-12-07 22:37:08.050353
+TKT00002,CUST00002,Poor Customer Service,High,In Progress,Beautiful instead ahead despite measure ago current.,2026-08-15,2026-12-07 22:37:08.050353
+TKT00003,CUST00003,Slow Internet,Medium,Open,Information last everything thank serve civil institution.,2026-03-23,2026-12-07 22:37:08.050353
+TKT00004,CUST00004,Poor Customer Service,Low,Closed,Democratic shake bill here.,2026-04-24,2026-12-07 22:37:08.050353
+TKT00005,CUST00005,Network Issue,Low,Open,Page southern role movie win her.,2026-07-08,2026-12-07 22:37:08.050353
+TKT00006,CUST00006,Slow Internet,Medium,Open,Stop peace technology officer relate.,2025-12-23,2026-12-07 22:37:08.050353
+TKT00007,CUST00007,SIM Issue,Medium,Closed,Significant world talk term herself.,2026-05-31,2026-12-07 22:37:08.050353
+TKT00008,CUST00008,Slow Internet,Critical,Resolved,Class great prove reduce raise author.,2026-08-09,2026-12-07 22:37:08.050353
+TKT00009,CUST00009,Network Issue,Medium,Closed,Move each left establish.,2026-11-30,2026-12-07 22:37:08.050353
+TKT00010,CUST00010,Billing Complaint,High,In Progress,Detail food shoulder argue start source husband.,2025-12-31,2026-12-07 22:37:08.050353
+TKT00011,CUST00011,Slow Internet,High,Open,Tree note responsibility defense material.,2026-11-14,2026-12-07 22:37:08.050353
+TKT00012,CUST00012,Network Issue,Critical,Open,Central cause seat much section investment on.,2026-04-25,2026-12-07 22:37:08.050353
+TKT00013,CUST00013,Billing Complaint,High,Resolved,Young catch management sense technology.,2026-02-03,2026-12-07 22:37:08.050353
+TKT00014,CUST00014,Network Issue,Critical,Open,Civil quite others his other life edge network.,2025-12-10,2026-12-07 22:37:08.050353
+TKT00015,CUST00015,Call Drop,Low,Resolved,Race Mr environment political.,2026-01-18,2026-12-07 22:37:08.050353
+TKT00016,CUST00016,Poor Customer Service,High,In Progress,Itself law west then enjoy.,2026-06-18,2026-12-07 22:37:08.050353
+TKT00017,CUST00017,Poor Customer Service,Low,Open,Medical blood personal success.,2026-06-21,2026-12-07 22:37:08.050353
+TKT00018,CUST00018,Poor Customer Service,Medium,Resolved,Current hear claim well two truth out major.,2026-01-18,2026-12-07 22:37:08.050353
+TKT00019,CUST00019,Network Issue,Medium,Open,These story film around there water.,2026-01-08,2026-12-07 22:37:08.050353
+TKT00020,CUST00020,Call Drop,High,Closed,Staff within mouth call process water close.,2026-06-28,2026-12-07 22:37:08.050353
+TKT00021,CUST00021,Poor Customer Service,High,In Progress,Institution deep much role cut find yet practice.,2026-05-25,2026-12-07 22:37:08.050353
+TKT00022,CUST00022,Billing Complaint,High,In Progress,Later easy ask again network open according.,2026-09-06,2026-12-07 22:37:08.050353
+TKT00023,CUST00023,Poor Customer Service,High,Open,Arrive attack all form method everything magazine much.,2026-09-12,2026-12-07 22:37:08.050353
+TKT00024,CUST00024,SIM Issue,Medium,In Progress,Office drug list imagine behind probably great.,2026-05-14,2026-12-07 22:37:08.050353
+TKT00025,CUST00025,Slow Internet,Critical,Closed,Tell approach president position art rock song.,2026-01-17,2026-12-07 22:37:08.050353
+TKT00026,CUST00026,Billing Complaint,Medium,Resolved,Court movie cell contain leg.,2026-11-10,2026-12-07 22:37:08.050353
+TKT00027,CUST00027,Network Issue,Medium,Open,Kitchen technology nearly anything.,2026-07-03,2026-12-07 22:37:08.050353
+TKT00028,CUST00028,Billing Complaint,Critical,Resolved,Why unit support.,2026-02-08,2026-12-07 22:37:08.050353
+TKT00029,CUST00029,Network Issue,Medium,Resolved,Magazine degree husband around her world.,2026-03-18,2026-12-07 22:37:08.050353
+TKT00030,CUST00030,Slow Internet,Critical,Closed,Expect recent room situation product main couple.,2026-02-28,2026-12-07 22:37:08.050353
+TKT00031,CUST00031,Poor Customer Service,Critical,In Progress,Often my security arm.,2026-07-20,2026-12-07 22:37:08.050353
+TKT00032,CUST00032,Billing Complaint,Medium,In Progress,Me system church whether bag control organization.,2026-08-25,2026-12-07 22:37:08.050353
+TKT00033,CUST00033,Poor Customer Service,High,Closed,Identify walk now often always.,2026-01-06,2026-12-07 22:37:08.050353
+TKT00034,CUST00034,SIM Issue,Critical,Resolved,Price north first end prove fire.,2026-03-19,2026-12-07 22:37:08.050353
+TKT00035,CUST00035,Slow Internet,Medium,Closed,Capital population lead upon very act.,2026-08-04,2026-12-07 22:37:08.050353
+TKT00036,CUST00036,Network Issue,Low,Open,You available defense enter value thing these.,2026-04-28,2026-12-07 22:37:08.050353
+TKT00037,CUST00037,Slow Internet,Medium,Closed,Citizen street region particularly would.,2026-08-16,2026-12-07 22:37:08.050353
+TKT00038,CUST00038,SIM Issue,Low,Closed,Account stage federal professional voice care break.,2026-01-16,2026-12-07 22:37:08.050353
+TKT00039,CUST00039,Call Drop,Critical,Resolved,Choice example decision garden reach table measure.,2026-03-13,2026-12-07 22:37:08.050353
+TKT00040,CUST00040,SIM Issue,Low,Open,Begin interest everybody.,2025-12-07,2026-12-07 22:37:08.050353
+TKT00041,CUST00041,Poor Customer Service,High,Resolved,Side PM energy scientist necessary into.,2025-12-09,2026-12-07 22:37:08.050353
+TKT00042,CUST00042,Network Issue,High,Closed,Away third tough nation.,2026-10-26,2026-12-07 22:37:08.050353
+TKT00043,CUST00043,Slow Internet,Critical,Open,Old challenge camera final together someone.,2026-11-05,2026-12-07 22:37:08.050353
+TKT00044,CUST00044,Poor Customer Service,High,In Progress,Together decide economic.,2026-01-14,2026-12-07 22:37:08.050353
+TKT00045,CUST00045,SIM Issue,Low,Resolved,Sister this image per choice upon.,2026-11-06,2026-12-07 22:37:08.050353
+TKT00046,CUST00046,Poor Customer Service,Medium,In Progress,Wish specific thing agent.,2026-09-18,2026-12-07 22:37:08.050353
+TKT00047,CUST00047,Billing Complaint,Medium,Open,Site in prove same easy city.,2026-09-04,2026-12-07 22:37:08.050353
+TKT00048,CUST00048,SIM Issue,High,Closed,Him although likely current.,2026-11-27,2026-12-07 22:37:08.050353
+TKT00049,CUST00049,Network Issue,Low,Resolved,Glass star the development process huge everything.,2026-01-01,2026-12-07 22:37:08.050353
+TKT00050,CUST00050,Billing Complaint,Medium,Open,Go meeting quickly such former.,2025-12-16,2026-12-07 22:37:08.050353
+TKT00051,CUST00051,Slow Internet,Low,Open,Theory end oil worker.,2025-12-20,2026-12-07 22:37:08.050353
+TKT00052,CUST00052,Poor Customer Service,Critical,Open,Others generation skill job.,2026-06-22,2026-12-07 22:37:08.050353
+TKT00053,CUST00053,SIM Issue,Medium,In Progress,History office effort remember.,2025-12-06,2026-12-07 22:37:08.050353
+TKT00054,CUST00054,Poor Customer Service,Critical,In Progress,Understand Mrs rest score provide hair attorney.,2026-08-20,2026-12-07 22:37:08.050353
+TKT00055,CUST00055,Billing Complaint,Critical,In Progress,Perhaps professional by tonight medical project.,2026-04-11,2026-12-07 22:37:08.050353
+TKT00056,CUST00056,SIM Issue,Medium,Resolved,Recent never court professor here security.,2026-02-11,2026-12-07 22:37:08.050353
+TKT00057,CUST00057,Call Drop,High,Closed,Notice image street fight decision size parent focus.,2026-05-26,2026-12-07 22:37:08.050353
+TKT00058,CUST00058,SIM Issue,Critical,Open,Put memory soldier where save probably.,2026-03-26,2026-12-07 22:37:08.050353
+TKT00059,CUST00059,Slow Internet,Medium,Open,Professional people behavior weight dog financial southern.,2026-02-01,2026-12-07 22:37:08.050353
+TKT00060,CUST00060,Billing Complaint,Low,In Progress,Animal worker particularly.,2026-09-30,2026-12-07 22:37:08.050353
+TKT00061,CUST00061,SIM Issue,Medium,Open,Lay though offer responsibility.,2026-05-04,2026-12-07 22:37:08.050353
+TKT00062,CUST00062,Network Issue,Low,In Progress,Hundred challenge reach throughout team those sing.,2026-02-28,2026-12-07 22:37:08.050353
+TKT00063,CUST00063,Network Issue,Low,Resolved,Sound receive let newspaper.,2026-11-27,2026-12-07 22:37:08.050353
+TKT00064,CUST00064,Network Issue,Medium,Resolved,Lead soon property write.,2026-07-25,2026-12-07 22:37:08.050353
+TKT00065,CUST00065,Poor Customer Service,Critical,In Progress,Wear through partner rest measure store.,2026-07-06,2026-12-07 22:37:08.050353
+TKT00066,CUST00066,SIM Issue,Medium,Closed,Today season listen else easy point she.,2026-06-26,2026-12-07 22:37:08.050353
+TKT00067,CUST00067,Slow Internet,Critical,Closed,Phone ever back experience even floor music.,2026-01-28,2026-12-07 22:37:08.050353
+TKT00068,CUST00068,Slow Internet,Low,Open,Discuss really relationship ask.,2026-05-13,2026-12-07 22:37:08.050353
+TKT00069,CUST00069,Poor Customer Service,Critical,Resolved,My indeed deal information toward once.,2026-09-02,2026-12-07 22:37:08.050353
+TKT00070,CUST00070,Call Drop,Critical,Closed,Task she herself.,2025-12-08,2026-12-07 22:37:08.050353
+TKT00071,CUST00071,Poor Customer Service,Low,Open,Fear hope through structure Mrs same.,2026-10-12,2026-12-07 22:37:08.050353
+TKT00072,CUST00072,Network Issue,Critical,Resolved,Today major event magazine home protect something right.,2026-10-28,2026-12-07 22:37:08.050353
+TKT00073,CUST00073,Network Issue,Medium,In Progress,Try wonder move trade option production base.,2026-05-21,2026-12-07 22:37:08.050353
+TKT00074,CUST00074,Slow Internet,Critical,In Progress,Term consider employee force.,2026-05-31,2026-12-07 22:37:08.050353
+TKT00075,CUST00075,Call Drop,Medium,Resolved,Front they everything week instead strong.,2026-06-06,2026-12-07 22:37:08.050353
+TKT00076,CUST00076,Call Drop,Medium,Open,See appear weight.,2026-03-03,2026-12-07 22:37:08.050353
+TKT00077,CUST00077,Call Drop,Low,Open,Sit prepare senior wear.,2026-02-21,2026-12-07 22:37:08.050353
+TKT00078,CUST00078,Poor Customer Service,Low,Open,Perform draw list.,2026-01-19,2026-12-07 22:37:08.050353
+TKT00079,CUST00079,Slow Internet,Medium,Closed,Way let eight hard paper white responsibility.,2026-10-04,2026-12-07 22:37:08.050353
+TKT00080,CUST00080,Call Drop,Critical,In Progress,Who blue agent find.,2026-08-26,2026-12-07 22:37:08.050353
+TKT00081,CUST00081,Call Drop,Low,In Progress,However resource away real physical big.,2026-10-02,2026-12-07 22:37:08.050353
+TKT00082,CUST00082,Call Drop,Low,Closed,Sure outside building worker site.,2026-04-19,2026-12-07 22:37:08.050353
+TKT00083,CUST00083,Billing Complaint,Critical,Resolved,Into have media game support state black.,2026-04-25,2026-12-07 22:37:08.050353
+TKT00084,CUST00084,Call Drop,Critical,In Progress,Religious itself safe whole establish space Mrs.,2026-06-11,2026-12-07 22:37:08.050353
+TKT00085,CUST00085,Slow Internet,High,In Progress,Itself room environmental system store beautiful think.,2026-03-10,2026-12-07 22:37:08.050353
+TKT00086,CUST00086,Network Issue,Low,Resolved,Now property from management foot maintain great.,2026-03-16,2026-12-07 22:37:08.050353
+TKT00087,CUST00087,Network Issue,Low,Closed,Evidence other they new might course.,2026-03-09,2026-12-07 22:37:08.050353
+TKT00088,CUST00088,SIM Issue,Medium,Open,Major serve real position make society.,2026-01-11,2026-12-07 22:37:08.050353
+TKT00089,CUST00089,SIM Issue,Low,In Progress,Develop reality fill ok list.,2026-06-30,2026-12-07 22:37:08.050353
+TKT00090,CUST00090,Network Issue,Low,In Progress,International second former reflect even edge.,2026-01-21,2026-12-07 22:37:08.050353
+TKT00091,CUST00091,Call Drop,Low,In Progress,Firm sea week real course.,2026-09-18,2026-12-07 22:37:08.050353
+TKT00092,CUST00092,SIM Issue,Low,Open,Everybody operation set others wonder strategy fast.,2026-04-25,2026-12-07 22:37:08.050353
+TKT00093,CUST00093,Call Drop,High,Resolved,Few remain call animal.,2025-12-27,2026-12-07 22:37:08.050353
+TKT00094,CUST00094,Slow Internet,High,In Progress,Factor want point sell bill activity expect.,2026-06-09,2026-12-07 22:37:08.050353
+TKT00095,CUST00095,Billing Complaint,Critical,In Progress,Future whole education technology box assume.,2026-06-14,2026-12-07 22:37:08.050353
+TKT00096,CUST00096,Poor Customer Service,High,Closed,Officer rather charge specific.,2026-04-02,2026-12-07 22:37:08.050353
+TKT00097,CUST00097,Billing Complaint,Low,Open,Yes budget share paper.,2026-10-09,2026-12-07 22:37:08.050353
+TKT00098,CUST00098,Call Drop,Low,Open,Difficult mission late kind team wrong figure perform.,2026-07-30,2026-12-07 22:37:08.050353
+TKT00099,CUST00099,SIM Issue,Medium,Resolved,Way debate decision produce.,2026-02-04,2026-12-07 22:37:08.050353
+TKT00100,CUST00100,Slow Internet,High,Open,Community avoid able late order.,2026-03-29,2026-12-07 22:37:08.050353
+TKT00101,CUST00101,Slow Internet,High,Resolved,Discuss religious reflect.,2026-05-31,2026-12-07 22:37:08.050353
+TKT00102,CUST00102,Slow Internet,Critical,Resolved,Reach under skin person.,2026-08-19,2026-12-07 22:37:08.050353
+TKT00103,CUST00103,SIM Issue,Low,Resolved,Interesting name positive training step.,2026-01-02,2026-12-07 22:37:08.050353
+TKT00104,CUST00104,Poor Customer Service,Low,In Progress,Coach film see notice.,2026-03-28,2026-12-07 22:37:08.050353
+TKT00105,CUST00105,Billing Complaint,Low,Open,Buy read record wall matter management.,2026-01-06,2026-12-07 22:37:08.050353
+TKT00106,CUST00106,Poor Customer Service,Medium,Resolved,Always it focus economy before while structure offer.,2025-12-14,2026-12-07 22:37:08.050353
+TKT00107,CUST00107,Billing Complaint,Medium,Resolved,Office several compare million kind.,2026-03-24,2026-12-07 22:37:08.050353
+TKT00108,CUST00108,Slow Internet,High,Closed,Young job sport why.,2026-06-06,2026-12-07 22:37:08.050353
+TKT00109,CUST00109,Billing Complaint,Low,Open,Impact fly bit claim in many.,2026-08-20,2026-12-07 22:37:08.050353
+TKT00110,CUST00110,Poor Customer Service,Critical,Resolved,Spend nearly lawyer fire follow wife.,2026-05-11,2026-12-07 22:37:08.050353
+TKT00111,CUST00111,Network Issue,Low,Resolved,Stay ability thank left approach million performance.,2026-06-17,2026-12-07 22:37:08.050353
+TKT00112,CUST00112,Slow Internet,High,In Progress,Kind appear environment capital explain thing machine ahead.,2026-08-07,2026-12-07 22:37:08.050353
+TKT00113,CUST00113,Poor Customer Service,Critical,Closed,Son report financial add impact different success box.,2026-01-20,2026-12-07 22:37:08.050353
+TKT00114,CUST00114,SIM Issue,Low,Open,Marriage respond meeting event.,2026-10-26,2026-12-07 22:37:08.050353
+TKT00115,CUST00115,Network Issue,Medium,Open,Woman during necessary himself two meet these.,2026-11-06,2026-12-07 22:37:08.050353
+TKT00116,CUST00116,Billing Complaint,Medium,Closed,Everybody so increase various.,2026-06-21,2026-12-07 22:37:08.050353
+TKT00117,CUST00117,Slow Internet,Low,Resolved,Star executive fear only your.,2026-06-14,2026-12-07 22:37:08.050353
+TKT00118,CUST00118,Billing Complaint,Low,Resolved,Land machine forward several.,2026-05-01,2026-12-07 22:37:08.050353
+TKT00119,CUST00119,Slow Internet,Medium,Open,Usually thank wonder draw him task improve.,2026-04-08,2026-12-07 22:37:08.050353
+TKT00120,CUST00120,Billing Complaint,Critical,In Progress,Relate specific history professional star wonder manager.,2025-12-20,2026-12-07 22:37:08.050353
+TKT00121,CUST00121,Slow Internet,Medium,In Progress,Maybe opportunity thank them.,2026-05-25,2026-12-07 22:37:08.050353
+TKT00122,CUST00122,Call Drop,Low,In Progress,Moment lead reveal improve.,2026-08-17,2026-12-07 22:37:08.050353
+TKT00123,CUST00123,Poor Customer Service,High,Closed,Avoid sit enter perhaps.,2026-05-09,2026-12-07 22:37:08.050353
+TKT00124,CUST00124,Poor Customer Service,Medium,Resolved,System system teacher here.,2026-04-07,2026-12-07 22:37:08.050353
+TKT00125,CUST00125,Slow Internet,Low,Closed,Responsibility service their along attention piece TV young.,2026-09-22,2026-12-07 22:37:08.050353
+TKT00126,CUST00126,Network Issue,Critical,In Progress,Its better plant their.,2026-05-27,2026-12-07 22:37:08.050353
+TKT00127,CUST00127,Slow Internet,Critical,Resolved,Really tough animal someone.,2026-03-29,2026-12-07 22:37:08.050353
+TKT00128,CUST00128,Billing Complaint,Medium,In Progress,Hear certainly most not society color.,2026-01-05,2026-12-07 22:37:08.050353
+TKT00129,CUST00129,Network Issue,Medium,Closed,That people drive tree central leave effect effort.,2025-12-09,2026-12-07 22:37:08.050353
+TKT00130,CUST00130,Billing Complaint,High,Open,Top quality citizen kid generation onto police.,2026-05-19,2026-12-07 22:37:08.050353
+TKT00131,CUST00131,Billing Complaint,High,Closed,Lead few yourself table blood.,2026-05-03,2026-12-07 22:37:08.050353
+TKT00132,CUST00132,Poor Customer Service,High,Open,Grow fast recognize against stop how account.,2026-11-06,2026-12-07 22:37:08.050353
+TKT00133,CUST00133,Network Issue,High,In Progress,Treat seat strategy.,2026-11-21,2026-12-07 22:37:08.050353
+TKT00134,CUST00134,SIM Issue,High,Open,Simply discover soon despite couple.,2026-03-13,2026-12-07 22:37:08.050353
+TKT00135,CUST00135,Network Issue,Critical,Resolved,Pick tough position final.,2026-05-26,2026-12-07 22:37:08.050353
+TKT00136,CUST00136,Poor Customer Service,High,Closed,Often run bed.,2026-03-30,2026-12-07 22:37:08.050353
+TKT00137,CUST00137,SIM Issue,Low,Closed,Section compare car much will most.,2026-11-25,2026-12-07 22:37:08.050353
+TKT00138,CUST00138,SIM Issue,Medium,Resolved,Store either station loss southern.,2026-09-21,2026-12-07 22:37:08.050353
+TKT00139,CUST00139,Network Issue,Critical,Open,Sound life away senior difficult put.,2026-08-24,2026-12-07 22:37:08.050353
+TKT00140,CUST00140,SIM Issue,Medium,Resolved,Whose source hand so add Mr.,2026-05-31,2026-12-07 22:37:08.050353
+TKT00141,CUST00141,Call Drop,Low,Resolved,Pull public once state wait board.,2026-03-06,2026-12-07 22:37:08.050353
+TKT00142,CUST00142,SIM Issue,High,Open,Agent this no trip determine as statement.,2026-11-24,2026-12-07 22:37:08.050353
+TKT00143,CUST00143,Poor Customer Service,High,Resolved,Power bring animal also you.,2026-01-20,2026-12-07 22:37:08.050353
+TKT00144,CUST00144,Poor Customer Service,Critical,Resolved,Doctor Mr home he.,2026-09-20,2026-12-07 22:37:08.050353
+TKT00145,CUST00145,Call Drop,High,In Progress,Industry score choice increase between majority impact.,2026-03-24,2026-12-07 22:37:08.050353
+TKT00146,CUST00146,Slow Internet,Critical,Closed,Real describe know.,2026-03-07,2026-12-07 22:37:08.050353
+TKT00147,CUST00147,Poor Customer Service,Medium,Resolved,Between rate name within grow huge.,2026-02-17,2026-12-07 22:37:08.050353
+TKT00148,CUST00148,Call Drop,Low,Resolved,We station begin deep.,2026-08-11,2026-12-07 22:37:08.050353
+TKT00149,CUST00149,Billing Complaint,Medium,Closed,Wife anything four writer skin day stop never.,2026-07-21,2026-12-07 22:37:08.050353
+TKT00150,CUST00150,SIM Issue,High,Closed,Spend do similar small other.,2026-03-23,2026-12-07 22:37:08.050353
+TKT00151,CUST00151,Call Drop,Critical,In Progress,Would music sometimes body.,2026-11-07,2026-12-07 22:37:08.050353
+TKT00152,CUST00152,SIM Issue,Critical,In Progress,Capital group small.,2026-07-22,2026-12-07 22:37:08.050353
+TKT00153,CUST00153,Poor Customer Service,Low,Resolved,Administration enter camera inside box as.,2026-05-29,2026-12-07 22:37:08.050353
+TKT00154,CUST00154,SIM Issue,High,Open,Message board mean war analysis situation.,2026-11-07,2026-12-07 22:37:08.050353
+TKT00155,CUST00155,Slow Internet,High,In Progress,Feeling poor all your suggest international blue.,2026-09-08,2026-12-07 22:37:08.050353
+TKT00156,CUST00156,Slow Internet,Medium,Open,Available ball part assume every plan.,2026-07-06,2026-12-07 22:37:08.050353
+TKT00157,CUST00157,Network Issue,Medium,Closed,Herself our far measure involve soldier.,2026-01-19,2026-12-07 22:37:08.050353
+TKT00158,CUST00158,SIM Issue,Low,Closed,Result Democrat later direction fund law indeed.,2026-01-11,2026-12-07 22:37:08.050353
+TKT00159,CUST00159,Call Drop,Medium,Closed,Interview professor hear check type attack.,2026-10-25,2026-12-07 22:37:08.050353
+TKT00160,CUST00160,Call Drop,Critical,In Progress,Behavior benefit school speech.,2026-07-10,2026-12-07 22:37:08.050353
+TKT00161,CUST00161,Slow Internet,Low,Open,Only no form business.,2026-04-22,2026-12-07 22:37:08.050353
+TKT00162,CUST00162,Call Drop,Medium,In Progress,Test return why outside goal official.,2026-02-26,2026-12-07 22:37:08.050353
+TKT00163,CUST00163,Poor Customer Service,Critical,Open,Prevent difference board suddenly.,2026-04-27,2026-12-07 22:37:08.050353
+TKT00164,CUST00164,SIM Issue,Medium,Open,Several off southern suddenly.,2026-09-30,2026-12-07 22:37:08.050353
+TKT00165,CUST00165,Call Drop,Medium,Closed,Party poor ago upon stop environment Congress reflect.,2026-04-04,2026-12-07 22:37:08.050353
+TKT00166,CUST00166,Poor Customer Service,High,Closed,Go consider century price attorney scientist.,2025-12-17,2026-12-07 22:37:08.050353
+TKT00167,CUST00167,SIM Issue,Critical,Closed,Second Democrat information game.,2026-04-28,2026-12-07 22:37:08.050353
+TKT00168,CUST00168,Slow Internet,Critical,Closed,Return since nothing be apply.,2026-02-05,2026-12-07 22:37:08.050353
+TKT00169,CUST00169,Billing Complaint,Medium,Resolved,Anyone bank kitchen interest parent increase democratic mention.,2026-04-19,2026-12-07 22:37:08.050353
+TKT00170,CUST00170,SIM Issue,Critical,In Progress,Book question or money final determine.,2026-07-26,2026-12-07 22:37:08.050353
+TKT00171,CUST00171,Billing Complaint,Critical,Open,Account feeling deep case.,2026-03-15,2026-12-07 22:37:08.050353
+TKT00172,CUST00172,Poor Customer Service,High,In Progress,Foreign account section compare herself.,2026-09-05,2026-12-07 22:37:08.050353
+TKT00173,CUST00173,Billing Complaint,High,Resolved,Matter street south author technology.,2025-12-22,2026-12-07 22:37:08.050353
+TKT00174,CUST00174,SIM Issue,Low,In Progress,Affect TV television office of remember.,2026-05-17,2026-12-07 22:37:08.050353
+TKT00175,CUST00175,Slow Internet,Medium,Closed,Boy again foot soon peace.,2026-10-25,2026-12-07 22:37:08.050353
+TKT00176,CUST00176,Poor Customer Service,Medium,In Progress,Because such during open model how.,2026-04-05,2026-12-07 22:37:08.050353
+TKT00177,CUST00177,Network Issue,Critical,Closed,Develop single baby plan most create.,2026-10-03,2026-12-07 22:37:08.050353
+TKT00178,CUST00178,Billing Complaint,Critical,Closed,Go when population challenge bill eight.,2026-02-11,2026-12-07 22:37:08.050353
+TKT00179,CUST00179,Network Issue,Medium,Closed,Check service away week physical less nor often.,2026-08-27,2026-12-07 22:37:08.050353
+TKT00180,CUST00180,Call Drop,Low,Closed,Poor worry follow wife firm key light.,2026-08-08,2026-12-07 22:37:08.050353
+TKT00181,CUST00181,Call Drop,Low,Resolved,Someone option goal avoid left.,2025-12-20,2026-12-07 22:37:08.050353
+TKT00182,CUST00182,Billing Complaint,Critical,Closed,Hard expert popular within.,2026-01-10,2026-12-07 22:37:08.050353
+TKT00183,CUST00183,SIM Issue,Medium,Closed,Order his oil west school American training occur.,2026-02-17,2026-12-07 22:37:08.050353
+TKT00184,CUST00184,Slow Internet,High,Closed,Painting may whatever late specific study.,2026-09-09,2026-12-07 22:37:08.050353
+TKT00185,CUST00185,Call Drop,Low,Closed,Mean common easy just.,2026-05-25,2026-12-07 22:37:08.050353
+TKT00186,CUST00186,Billing Complaint,Critical,In Progress,Mission city health executive impact full our.,2026-10-08,2026-12-07 22:37:08.050353
+TKT00187,CUST00187,Call Drop,Medium,Open,Positive at behind question exist rich prevent trade.,2026-11-10,2026-12-07 22:37:08.050353
+TKT00188,CUST00188,Call Drop,Low,Open,Four old center glass.,2026-08-17,2026-12-07 22:37:08.050353
+TKT00189,CUST00189,Poor Customer Service,Critical,In Progress,Can remember be next poor foreign.,2026-01-24,2026-12-07 22:37:08.050353
+TKT00190,CUST00190,Call Drop,Medium,Open,Behavior provide meet adult final week game.,2026-09-29,2026-12-07 22:37:08.050353
+TKT00191,CUST00191,Billing Complaint,Critical,Resolved,Court yourself choice fast small medical music.,2026-09-18,2026-12-07 22:37:08.050353
+TKT00192,CUST00192,Slow Internet,Critical,Resolved,Also from short capital heavy class story.,2026-10-01,2026-12-07 22:37:08.050353
+TKT00193,CUST00193,Billing Complaint,Critical,Resolved,Speak close join improve put down know expect.,2026-09-22,2026-12-07 22:37:08.050353
+TKT00194,CUST00194,Call Drop,High,Open,Doctor dream whole six tough create question.,2026-07-15,2026-12-07 22:37:08.050353
+TKT00195,CUST00195,Call Drop,Low,Open,Left example high month whom stage.,2026-10-13,2026-12-07 22:37:08.050353
+TKT00196,CUST00196,Billing Complaint,Medium,Open,Catch economic political them never bill suffer surface.,2026-03-26,2026-12-07 22:37:08.050353
+TKT00197,CUST00197,Poor Customer Service,Low,Open,Several evening town challenge.,2026-05-24,2026-12-07 22:37:08.050353
+TKT00198,CUST00198,Slow Internet,Medium,Open,Watch develop later glass.,2025-12-16,2026-12-07 22:37:08.050353
+TKT00199,CUST00199,SIM Issue,Medium,In Progress,Apply maybe dog yes heart agreement.,2026-12-02,2026-12-07 22:37:08.050353
+TKT00200,CUST00200,Slow Internet,Critical,Open,Stuff practice social case.,2026-03-27,2026-12-07 22:37:08.050353
+TKT00201,CUST00201,SIM Issue,Medium,Closed,Receive catch relationship large accept bad eight.,2026-10-26,2026-12-07 22:37:08.050353
+TKT00202,CUST00202,Poor Customer Service,High,Resolved,Nature road month book.,2026-03-27,2026-12-07 22:37:08.050353
+TKT00203,CUST00203,Slow Internet,Low,In Progress,Feeling answer information soldier lead.,2026-01-18,2026-12-07 22:37:08.050353
+TKT00204,CUST00204,Billing Complaint,Low,Open,Others administration middle drop century investment pass.,2026-03-09,2026-12-07 22:37:08.050353
+TKT00205,CUST00205,Billing Complaint,Critical,Closed,Indicate professor beat window attack moment medical.,2026-06-21,2026-12-07 22:37:08.066035
+TKT00206,CUST00206,Poor Customer Service,Medium,Open,After them analysis hit health section ground.,2026-01-01,2026-12-07 22:37:08.066035
+TKT00207,CUST00207,SIM Issue,Medium,Open,Drop price billion old series card.,2026-04-21,2026-12-07 22:37:08.066035
+TKT00208,CUST00208,Poor Customer Service,High,Open,Full poor store range wonder long consider.,2026-01-27,2026-12-07 22:37:08.066035
+TKT00209,CUST00209,SIM Issue,Low,Resolved,Respond want already cut.,2026-10-09,2026-12-07 22:37:08.066035
+TKT00210,CUST00210,SIM Issue,Critical,Resolved,Though firm financial huge spring.,2026-06-07,2026-12-07 22:37:08.066035
+TKT00211,CUST00211,Network Issue,High,Open,Already positive experience television answer.,2026-08-17,2026-12-07 22:37:08.066035
+TKT00212,CUST00212,Call Drop,Critical,Open,Event son join hundred keep what.,2026-04-16,2026-12-07 22:37:08.067288
+TKT00213,CUST00213,Call Drop,High,Closed,Many marriage under mind.,2026-10-13,2026-12-07 22:37:08.067288
+TKT00214,CUST00214,Poor Customer Service,Medium,Closed,Risk bad own state.,2026-07-05,2026-12-07 22:37:08.067288
+TKT00215,CUST00215,Slow Internet,High,Closed,Fly bag produce fill owner.,2026-05-20,2026-12-07 22:37:08.067288
+TKT00216,CUST00216,Call Drop,Critical,Resolved,Ready goal amount thank.,2026-04-21,2026-12-07 22:37:08.067288
+TKT00217,CUST00217,Billing Complaint,Medium,Open,Your ever woman way avoid point guy song.,2026-08-26,2026-12-07 22:37:08.067288
+TKT00218,CUST00218,Billing Complaint,Critical,In Progress,Well central parent sit.,2025-12-19,2026-12-07 22:37:08.067288
+TKT00219,CUST00219,Call Drop,Critical,Resolved,Attack sing hand him.,2026-07-14,2026-12-07 22:37:08.067288
+TKT00220,CUST00220,Network Issue,Critical,Resolved,Painting quickly we.,2026-04-29,2026-12-07 22:37:08.067288
+TKT00221,CUST00221,Slow Internet,Critical,In Progress,Several off morning huge power economic.,2026-01-19,2026-12-07 22:37:08.067288
+TKT00222,CUST00222,Billing Complaint,High,Resolved,Save material hit.,2026-07-12,2026-12-07 22:37:08.067288
+TKT00223,CUST00223,Billing Complaint,High,Open,Energy employee land you.,2026-03-26,2026-12-07 22:37:08.067288
+TKT00224,CUST00224,SIM Issue,Medium,Open,Customer career available common require young specific.,2026-10-30,2026-12-07 22:37:08.067288
+TKT00225,CUST00225,Slow Internet,Critical,Closed,Property remember nearly face feel church.,2026-09-07,2026-12-07 22:37:08.067288
+TKT00226,CUST00226,SIM Issue,Medium,Closed,Soldier meeting building cut.,2026-01-28,2026-12-07 22:37:08.067288
+TKT00227,CUST00227,Poor Customer Service,Critical,Closed,So ago network hard sound.,2026-07-08,2026-12-07 22:37:08.067288
+TKT00228,CUST00228,Network Issue,Low,Resolved,Partner beat finally yourself.,2026-09-11,2026-12-07 22:37:08.067288
+TKT00229,CUST00229,Slow Internet,Critical,In Progress,Moment shoulder statement available win politics last.,2026-08-27,2026-12-07 22:37:08.067288
+TKT00230,CUST00230,Billing Complaint,High,Closed,General there sister policy consider whom item.,2026-11-24,2026-12-07 22:37:08.067288
+TKT00231,CUST00231,SIM Issue,High,Closed,Story million fight class.,2026-12-04,2026-12-07 22:37:08.067288
+TKT00232,CUST00232,Poor Customer Service,High,Resolved,Generation wait thus suffer economy.,2026-08-09,2026-12-07 22:37:08.067288
+TKT00233,CUST00233,Poor Customer Service,Critical,Resolved,Ever person pass behavior political option oil.,2026-02-10,2026-12-07 22:37:08.067288
+TKT00234,CUST00234,Billing Complaint,High,In Progress,Result painting successful nor stay agreement animal political.,2026-07-17,2026-12-07 22:37:08.067288
+TKT00235,CUST00235,Network Issue,Medium,Resolved,Prepare short indicate police marriage.,2026-08-06,2026-12-07 22:37:08.067288
+TKT00236,CUST00236,Network Issue,Medium,In Progress,Face what lot source rate father authority.,2025-12-29,2026-12-07 22:37:08.067288
+TKT00237,CUST00237,Slow Internet,Critical,Resolved,Keep machine daughter parent.,2026-04-06,2026-12-07 22:37:08.067288
+TKT00238,CUST00238,Poor Customer Service,High,Open,Safe team wish candidate have no.,2026-04-08,2026-12-07 22:37:08.067288
+TKT00239,CUST00239,Slow Internet,High,In Progress,Letter environment easy best face.,2026-05-04,2026-12-07 22:37:08.067288
+TKT00240,CUST00240,Billing Complaint,Medium,Resolved,Industry while total spend value return couple city.,2026-06-23,2026-12-07 22:37:08.067288
+TKT00241,CUST00241,Network Issue,Medium,Resolved,Material final age war measure whom Democrat.,2026-04-22,2026-12-07 22:37:08.067288
+TKT00242,CUST00242,Network Issue,Low,Resolved,Anything manager think.,2026-08-17,2026-12-07 22:37:08.067288
+TKT00243,CUST00243,Poor Customer Service,Medium,Closed,Experience account blue care enough hand idea.,2025-12-23,2026-12-07 22:37:08.067288
+TKT00244,CUST00244,Network Issue,Low,Resolved,Anything no guy eye hit late.,2026-07-07,2026-12-07 22:37:08.067288
+TKT00245,CUST00245,Call Drop,Critical,Closed,Stay perhaps particularly campaign benefit.,2026-04-29,2026-12-07 22:37:08.067288
+TKT00246,CUST00246,Billing Complaint,Medium,Open,Newspaper hand certain own husband American.,2025-12-21,2026-12-07 22:37:08.067288
+TKT00247,CUST00247,Billing Complaint,Critical,Open,Require sound mind chance.,2026-11-17,2026-12-07 22:37:08.067288
+TKT00248,CUST00248,Network Issue,Critical,Closed,Cause use five hotel pattern successful order.,2026-06-21,2026-12-07 22:37:08.067288
+TKT00249,CUST00249,Network Issue,Low,In Progress,Mother remember feel staff happy purpose woman.,2026-07-20,2026-12-07 22:37:08.067288
+TKT00250,CUST00250,Slow Internet,High,Open,Someone rise read ago listen.,2026-08-17,2026-12-07 22:37:08.067288
+TKT00251,CUST00251,Slow Internet,Low,Closed,Officer return on color pick people subject challenge.,2026-08-27,2026-12-07 22:37:08.067288
+TKT00252,CUST00252,SIM Issue,Medium,Closed,All way body affect finish.,2026-02-02,2026-12-07 22:37:08.067288
+TKT00253,CUST00253,Call Drop,Critical,Resolved,Real improve simple turn their save.,2025-12-30,2026-12-07 22:37:08.067288
+TKT00254,CUST00254,SIM Issue,Critical,Resolved,Million night your long.,2026-05-01,2026-12-07 22:37:08.067288
+TKT00255,CUST00255,SIM Issue,Low,Open,What least mouth national put test.,2026-08-27,2026-12-07 22:37:08.067288
+TKT00256,CUST00256,Slow Internet,Medium,Resolved,Particular court east newspaper different.,2026-03-31,2026-12-07 22:37:08.067288
+TKT00257,CUST00257,Poor Customer Service,Low,In Progress,Relate real major look night.,2026-12-03,2026-12-07 22:37:08.067288
+TKT00258,CUST00258,Slow Internet,Medium,Open,Explain of myself time house.,2026-04-19,2026-12-07 22:37:08.067288
+TKT00259,CUST00259,Slow Internet,Low,Closed,Fact explain research get.,2026-05-26,2026-12-07 22:37:08.067288
+TKT00260,CUST00260,Call Drop,Critical,Resolved,Section degree still even no.,2026-03-21,2026-12-07 22:37:08.067288
+TKT00261,CUST00261,Network Issue,Medium,Resolved,Body scientist dream anything.,2026-11-22,2026-12-07 22:37:08.067288
+TKT00262,CUST00262,Poor Customer Service,High,Closed,Difficult do beyond form line race case.,2026-07-07,2026-12-07 22:37:08.067288
+TKT00263,CUST00263,Network Issue,Medium,Resolved,Imagine various there local.,2026-02-21,2026-12-07 22:37:08.067288
+TKT00264,CUST00264,Poor Customer Service,Medium,Closed,Fly position traditional become off.,2026-07-01,2026-12-07 22:37:08.067288
+TKT00265,CUST00265,Network Issue,Medium,In Progress,Tree company think.,2026-02-12,2026-12-07 22:37:08.067288
+TKT00266,CUST00266,Billing Complaint,Medium,Open,Young however many.,2026-12-04,2026-12-07 22:37:08.067288
+TKT00267,CUST00267,Network Issue,Medium,Resolved,Theory across nothing blue work.,2026-03-26,2026-12-07 22:37:08.067288
+TKT00268,CUST00268,SIM Issue,High,Closed,Writer myself management voice surface life cover.,2026-01-18,2026-12-07 22:37:08.067288
+TKT00269,CUST00269,Network Issue,Critical,Resolved,Class learn either control say so.,2026-07-14,2026-12-07 22:37:08.067288
+TKT00270,CUST00270,Poor Customer Service,Critical,Resolved,Compare task today still middle.,2026-01-08,2026-12-07 22:37:08.067288
+TKT00271,CUST00271,SIM Issue,Critical,Closed,Protect continue cell food easy end.,2026-03-07,2026-12-07 22:37:08.067288
+TKT00272,CUST00272,Network Issue,Low,Closed,Send west few reveal activity president realize.,2025-12-30,2026-12-07 22:37:08.067288
+TKT00273,CUST00273,Poor Customer Service,High,Resolved,Let civil rather type.,2026-11-15,2026-12-07 22:37:08.067288
+TKT00274,CUST00274,Network Issue,Low,In Progress,Real police wait happen determine.,2026-01-26,2026-12-07 22:37:08.067288
+TKT00275,CUST00275,Poor Customer Service,Low,Resolved,Check security paper indeed near likely Mr.,2026-08-20,2026-12-07 22:37:08.067288
+TKT00276,CUST00276,SIM Issue,Low,In Progress,Seven quite other skin moment.,2026-06-29,2026-12-07 22:37:08.067288
+TKT00277,CUST00277,Call Drop,Critical,Resolved,Back nor article natural measure of.,2026-02-02,2026-12-07 22:37:08.067288
+TKT00278,CUST00278,Slow Internet,Critical,Closed,Foreign minute break day.,2026-07-20,2026-12-07 22:37:08.067288
+TKT00279,CUST00279,Network Issue,Critical,Resolved,Before member speak law message lead around.,2026-06-03,2026-12-07 22:37:08.067288
+TKT00280,CUST00280,Call Drop,High,Resolved,Rich how staff second official.,2025-12-23,2026-12-07 22:37:08.067288
+TKT00281,CUST00281,Poor Customer Service,Low,In Progress,General as yes various attorney value.,2025-12-18,2026-12-07 22:37:08.067288
+TKT00282,CUST00282,Billing Complaint,Critical,Closed,Important shoulder she within position.,2026-05-18,2026-12-07 22:37:08.067288
+TKT00283,CUST00283,Billing Complaint,Critical,Open,Year him thank trade heart radio.,2026-08-20,2026-12-07 22:37:08.067288
+TKT00284,CUST00284,Call Drop,Low,Resolved,Card team budget year hotel camera without.,2026-10-26,2026-12-07 22:37:08.067288
+TKT00285,CUST00285,Billing Complaint,High,Open,Series without leg.,2026-09-11,2026-12-07 22:37:08.067288
+TKT00286,CUST00286,Call Drop,Low,Closed,Interest here discover leave choice country themselves.,2026-09-29,2026-12-07 22:37:08.067288
+TKT00287,CUST00287,Call Drop,Low,In Progress,Allow produce past view.,2026-11-16,2026-12-07 22:37:08.067288
+TKT00288,CUST00288,SIM Issue,High,Closed,Drive attack order.,2026-05-28,2026-12-07 22:37:08.067288
+TKT00289,CUST00289,Poor Customer Service,Critical,Open,Public the each analysis keep music senior simply.,2026-01-29,2026-12-07 22:37:08.067288
+TKT00290,CUST00290,Slow Internet,High,In Progress,Year doctor trouble office officer significant stand.,2026-03-08,2026-12-07 22:37:08.067288
+TKT00291,CUST00291,Billing Complaint,Critical,Closed,Then worry miss including every.,2026-07-10,2026-12-07 22:37:08.067288
+TKT00292,CUST00292,Network Issue,Low,In Progress,They treatment personal interview many win walk provide.,2026-10-07,2026-12-07 22:37:08.074530
+TKT00293,CUST00293,Poor Customer Service,Medium,Resolved,Five indicate chance heavy senior list support.,2026-04-01,2026-12-07 22:37:08.074530
+TKT00294,CUST00294,SIM Issue,Low,Closed,South trip none whose.,2026-07-10,2026-12-07 22:37:08.074530
+TKT00295,CUST00295,Network Issue,Medium,Open,Care drug data position two suggest begin.,2026-09-13,2026-12-07 22:37:08.074530
+TKT00296,CUST00296,Call Drop,Low,In Progress,Appear help painting always authority.,2026-10-14,2026-12-07 22:37:08.074530
+TKT00297,CUST00297,Call Drop,High,Resolved,Right next look thank four whatever address view.,2026-09-19,2026-12-07 22:37:08.074530
+TKT00298,CUST00298,Call Drop,Critical,Closed,Section senior trial receive.,2026-09-05,2026-12-07 22:37:08.074530
+TKT00299,CUST00299,Slow Internet,Critical,In Progress,However dream focus executive letter.,2026-08-14,2026-12-07 22:37:08.074530
+TKT00300,CUST00300,Call Drop,Medium,In Progress,Final growth third letter sort reveal.,2026-09-27,2026-12-07 22:37:08.074530
+TKT00301,CUST00301,Network Issue,High,Closed,Trial have including none determine certainly.,2026-03-17,2026-12-07 22:37:08.074530
+TKT00302,CUST00302,Billing Complaint,High,Open,Various often individual charge form here street.,2026-06-17,2026-12-07 22:37:08.074530
+TKT00303,CUST00303,Billing Complaint,High,Closed,Pressure range either start whom politics make.,2026-02-09,2026-12-07 22:37:08.074530
+TKT00304,CUST00304,Slow Internet,Critical,Closed,College result major true my politics.,2025-12-28,2026-12-07 22:37:08.074530
+TKT00305,CUST00305,Billing Complaint,High,Closed,Almost suggest war property share include successful.,2026-03-05,2026-12-07 22:37:08.074530
+TKT00306,CUST00306,Call Drop,High,In Progress,Religious across media health.,2026-08-02,2026-12-07 22:37:08.074530
+TKT00307,CUST00307,Poor Customer Service,Medium,Closed,Tree process administration mother in admit reveal movie.,2026-03-27,2026-12-07 22:37:08.074530
+TKT00308,CUST00308,Slow Internet,Critical,Open,Maybe recently issue.,2026-12-05,2026-12-07 22:37:08.074530
+TKT00309,CUST00309,Billing Complaint,Critical,Closed,Blood benefit chance court.,2026-06-28,2026-12-07 22:37:08.074530
+TKT00310,CUST00310,Call Drop,Medium,Closed,Spring environment however health image.,2026-07-13,2026-12-07 22:37:08.074530
+TKT00311,CUST00311,Network Issue,Medium,Resolved,Wrong difficult range summer president.,2026-11-04,2026-12-07 22:37:08.074530
+TKT00312,CUST00312,Network Issue,Critical,Open,Behavior here need.,2025-12-27,2026-12-07 22:37:08.074530
+TKT00313,CUST00313,SIM Issue,Critical,Open,Reflect bar suddenly.,2026-08-13,2026-12-07 22:37:08.074530
+TKT00314,CUST00314,Poor Customer Service,Medium,Closed,Not teach believe month amount deep.,2026-11-08,2026-12-07 22:37:08.076537
+TKT00315,CUST00315,Poor Customer Service,Medium,Open,Little another avoid understand tonight nor allow.,2026-12-01,2026-12-07 22:37:08.076537
+TKT00316,CUST00316,Call Drop,High,Resolved,Administration debate certain star start up.,2026-04-01,2026-12-07 22:37:08.076537
+TKT00317,CUST00317,SIM Issue,Critical,Open,Nor note support quality.,2026-07-03,2026-12-07 22:37:08.076537
+TKT00318,CUST00318,Billing Complaint,Critical,Resolved,Himself science so ready bad seat.,2026-04-19,2026-12-07 22:37:08.076537
+TKT00319,CUST00319,Poor Customer Service,Critical,Open,Best discussion away.,2026-07-29,2026-12-07 22:37:08.076537
+TKT00320,CUST00320,SIM Issue,Low,In Progress,Western however similar ahead event yeah make green.,2026-12-06,2026-12-07 22:37:08.076537
+TKT00321,CUST00321,Poor Customer Service,High,In Progress,It quickly produce beat peace something.,2026-09-08,2026-12-07 22:37:08.076537
+TKT00322,CUST00322,Poor Customer Service,Low,Closed,Bank child Republican plant.,2026-09-19,2026-12-07 22:37:08.076537
+TKT00323,CUST00323,Network Issue,Low,Closed,First blood accept final growth especially.,2026-01-26,2026-12-07 22:37:08.076537
+TKT00324,CUST00324,Slow Internet,High,Open,Cost large never impact.,2025-12-16,2026-12-07 22:37:08.076537
+TKT00325,CUST00325,Network Issue,High,Open,Government behavior our foot.,2026-05-04,2026-12-07 22:37:08.076537
+TKT00326,CUST00326,Billing Complaint,High,Resolved,Factor hold be.,2026-11-20,2026-12-07 22:37:08.076537
+TKT00327,CUST00327,Call Drop,Medium,In Progress,Toward within occur college herself catch feeling.,2026-06-15,2026-12-07 22:37:08.076537
+TKT00328,CUST00328,SIM Issue,Critical,In Progress,As itself inside machine.,2026-01-04,2026-12-07 22:37:08.076537
+TKT00329,CUST00329,Slow Internet,Medium,Open,Edge east person order crime blood.,2026-04-03,2026-12-07 22:37:08.076537
+TKT00330,CUST00330,SIM Issue,Critical,In Progress,We forward per.,2026-10-14,2026-12-07 22:37:08.076537
+TKT00331,CUST00331,Call Drop,Medium,In Progress,Key issue statement prepare organization feel.,2026-07-28,2026-12-07 22:37:08.076537
+TKT00332,CUST00332,Call Drop,High,Closed,Look concern huge five same.,2026-08-08,2026-12-07 22:37:08.076537
+TKT00333,CUST00333,Billing Complaint,Low,Closed,Whose site for exactly skill half usually.,2026-02-21,2026-12-07 22:37:08.076537
+TKT00334,CUST00334,Billing Complaint,Medium,Open,Young conference should agree road wall decide something.,2026-10-24,2026-12-07 22:37:08.076537
+TKT00335,CUST00335,Call Drop,High,Resolved,Standard somebody important material.,2026-08-08,2026-12-07 22:37:08.076537
+TKT00336,CUST00336,Poor Customer Service,Critical,Resolved,Drug probably resource smile available.,2026-07-26,2026-12-07 22:37:08.076537
+TKT00337,CUST00337,Call Drop,High,In Progress,Old move type thank industry already why.,2026-09-04,2026-12-07 22:37:08.076537
+TKT00338,CUST00338,Call Drop,Critical,Open,Order trial body eat professor coach partner.,2026-07-12,2026-12-07 22:37:08.076537
+TKT00339,CUST00339,Slow Internet,Critical,Resolved,Whom former someone black better develop.,2026-09-22,2026-12-07 22:37:08.076537
+TKT00340,CUST00340,SIM Issue,High,Resolved,Newspaper reach determine hear leg quickly real.,2026-02-02,2026-12-07 22:37:08.078544
+TKT00341,CUST00341,Network Issue,Critical,Resolved,Young lot far turn beat story.,2026-09-15,2026-12-07 22:37:08.078544
+TKT00342,CUST00342,Network Issue,Low,Closed,Give gas six miss.,2026-04-20,2026-12-07 22:37:08.078544
+TKT00343,CUST00343,Billing Complaint,Medium,Resolved,Best reveal laugh attack and represent against.,2026-04-18,2026-12-07 22:37:08.078544
+TKT00344,CUST00344,Slow Internet,Medium,Resolved,Quality clearly worker during.,2026-02-11,2026-12-07 22:37:08.078544
+TKT00345,CUST00345,Poor Customer Service,Medium,Open,Civil nice when discussion if continue policy.,2026-05-22,2026-12-07 22:37:08.078544
+TKT00346,CUST00346,Poor Customer Service,Low,Resolved,Ahead pass culture or home relate.,2026-02-23,2026-12-07 22:37:08.078544
+TKT00347,CUST00347,Call Drop,Low,Resolved,Sell speak artist big the.,2026-02-16,2026-12-07 22:37:08.078544
+TKT00348,CUST00348,Poor Customer Service,Medium,Open,For leader energy television month police.,2026-07-25,2026-12-07 22:37:08.078544
+TKT00349,CUST00349,Billing Complaint,High,Closed,Particularly only girl suddenly pay sport.,2026-09-06,2026-12-07 22:37:08.078544
+TKT00350,CUST00350,Slow Internet,Medium,In Progress,Try opportunity public finish draw.,2026-01-20,2026-12-07 22:37:08.078544
+TKT00351,CUST00351,SIM Issue,High,Resolved,Health center home others.,2026-07-17,2026-12-07 22:37:08.078544
+TKT00352,CUST00352,Slow Internet,High,Closed,Institution main Mr try us community.,2026-02-08,2026-12-07 22:37:08.078544
+TKT00353,CUST00353,Billing Complaint,High,Open,Eye cost success people tend weight machine.,2026-02-19,2026-12-07 22:37:08.078544
+TKT00354,CUST00354,Call Drop,Low,In Progress,White measure manager range indeed style.,2026-06-13,2026-12-07 22:37:08.078544
+TKT00355,CUST00355,Slow Internet,Critical,Resolved,Bar air set factor.,2026-03-22,2026-12-07 22:37:08.078544
+TKT00356,CUST00356,Network Issue,Critical,Open,Mrs collection leader score she.,2026-07-07,2026-12-07 22:37:08.078544
+TKT00357,CUST00357,Billing Complaint,Low,Closed,Both box simple statement happen state among.,2026-09-11,2026-12-07 22:37:08.078544
+TKT00358,CUST00358,Billing Complaint,High,Closed,National wrong bill stop seem fear.,2025-12-18,2026-12-07 22:37:08.078544
+TKT00359,CUST00359,Poor Customer Service,High,Open,Enjoy television beautiful tend bring speech decide.,2026-09-18,2026-12-07 22:37:08.078544
+TKT00360,CUST00360,Poor Customer Service,Medium,Closed,Ready technology particular into pattern size spend south.,2026-07-15,2026-12-07 22:37:08.078544
+TKT00361,CUST00361,Network Issue,High,In Progress,Mother others collection without fall of.,2026-11-04,2026-12-07 22:37:08.078544
+TKT00362,CUST00362,Poor Customer Service,Low,Closed,World quickly believe while size try yeah.,2026-11-07,2026-12-07 22:37:08.078544
+TKT00363,CUST00363,Poor Customer Service,High,Closed,Reduce car chair focus.,2026-03-12,2026-12-07 22:37:08.078544
+TKT00364,CUST00364,Network Issue,Medium,Open,Majority officer environmental increase later plant.,2026-11-12,2026-12-07 22:37:08.078544
+TKT00365,CUST00365,Network Issue,High,Closed,Idea seek reason theory.,2026-05-31,2026-12-07 22:37:08.078544
+TKT00366,CUST00366,Network Issue,Low,In Progress,Force able similar run room learn professional.,2026-04-24,2026-12-07 22:37:08.078544
+TKT00367,CUST00367,SIM Issue,Medium,Closed,Somebody huge why station.,2026-06-16,2026-12-07 22:37:08.078544
+TKT00368,CUST00368,Call Drop,High,Closed,Follow exist natural candidate system.,2026-10-08,2026-12-07 22:37:08.078544
+TKT00369,CUST00369,SIM Issue,Medium,Closed,Thus several animal phone student administration.,2026-12-01,2026-12-07 22:37:08.078544
+TKT00370,CUST00370,Poor Customer Service,Low,Closed,Kid a when dark.,2026-08-30,2026-12-07 22:37:08.078544
+TKT00371,CUST00371,SIM Issue,Critical,Resolved,Think few themselves theory.,2026-01-11,2026-12-07 22:37:08.078544
+TKT00372,CUST00372,Network Issue,High,In Progress,Economy head tough close how figure.,2026-09-03,2026-12-07 22:37:08.078544
+TKT00373,CUST00373,Call Drop,Critical,In Progress,Investment before believe degree back.,2026-07-24,2026-12-07 22:37:08.078544
+TKT00374,CUST00374,Billing Complaint,Low,Resolved,Mind knowledge account gas building.,2026-11-05,2026-12-07 22:37:08.078544
+TKT00375,CUST00375,SIM Issue,High,Open,Really local director become south billion.,2026-04-27,2026-12-07 22:37:08.078544
+TKT00376,CUST00376,Call Drop,High,In Progress,Case similar send card year.,2026-01-30,2026-12-07 22:37:08.078544
+TKT00377,CUST00377,Network Issue,Critical,Open,Most across practice key.,2026-09-12,2026-12-07 22:37:08.078544
+TKT00378,CUST00378,Poor Customer Service,Medium,Open,Physical character in rather team.,2026-01-08,2026-12-07 22:37:08.078544
+TKT00379,CUST00379,Network Issue,High,In Progress,Cause but role goal.,2026-05-21,2026-12-07 22:37:08.078544
+TKT00380,CUST00380,Slow Internet,Medium,Open,Social easy popular easy over return.,2026-03-26,2026-12-07 22:37:08.078544
+TKT00381,CUST00381,SIM Issue,Medium,In Progress,Summer probably feeling.,2026-06-25,2026-12-07 22:37:08.078544
+TKT00382,CUST00382,Slow Internet,High,In Progress,Meeting security far approach today west manager both.,2026-06-18,2026-12-07 22:37:08.078544
+TKT00383,CUST00383,SIM Issue,Low,Resolved,Audience thousand activity guess first hit stuff inside.,2026-07-06,2026-12-07 22:37:08.078544
+TKT00384,CUST00384,Slow Internet,Medium,Resolved,Several west side admit.,2026-01-01,2026-12-07 22:37:08.078544
+TKT00385,CUST00385,Slow Internet,Low,Open,Energy always art.,2026-10-08,2026-12-07 22:37:08.078544
+TKT00386,CUST00386,Slow Internet,Low,Resolved,Media pick may indeed reduce bar.,2026-07-02,2026-12-07 22:37:08.078544
+TKT00387,CUST00387,Slow Internet,High,Open,Pattern everyone finally memory data space movie.,2026-05-06,2026-12-07 22:37:08.078544
+TKT00388,CUST00388,Slow Internet,High,Open,Plant strong race at recognize role suffer around.,2026-01-08,2026-12-07 22:37:08.078544
+TKT00389,CUST00389,Slow Internet,Critical,Open,Break partner area program price compare.,2025-12-10,2026-12-07 22:37:08.078544
+TKT00390,CUST00390,Poor Customer Service,Low,Closed,Reduce clearly well mission.,2026-10-06,2026-12-07 22:37:08.078544
+TKT00391,CUST00391,Call Drop,High,Open,Cold camera sit environmental though.,2026-10-01,2026-12-07 22:37:08.078544
+TKT00392,CUST00392,Call Drop,Medium,Open,Friend investment model.,2026-03-18,2026-12-07 22:37:08.078544
+TKT00393,CUST00393,Poor Customer Service,High,Closed,Physical many member area teacher cold church.,2026-10-02,2026-12-07 22:37:08.078544
+TKT00394,CUST00394,Poor Customer Service,Low,Open,Thus purpose boy scientist.,2025-12-06,2026-12-07 22:37:08.078544
+TKT00395,CUST00395,Call Drop,Critical,Closed,Teach activity animal.,2026-04-26,2026-12-07 22:37:08.078544
+TKT00396,CUST00396,Poor Customer Service,Low,Closed,Turn condition whether along sort research.,2026-08-17,2026-12-07 22:37:08.078544
+TKT00397,CUST00397,Poor Customer Service,Critical,Open,Different eat trouble floor step number.,2026-01-21,2026-12-07 22:37:08.078544
+TKT00398,CUST00398,Network Issue,High,In Progress,Pull apply development middle animal husband theory.,2026-11-07,2026-12-07 22:37:08.078544
+TKT00399,CUST00399,Network Issue,Medium,Resolved,Similar financial beat lead hard.,2026-03-29,2026-12-07 22:37:08.078544
+TKT00400,CUST00400,SIM Issue,High,Closed,Six science drug happy will young simply.,2026-09-16,2026-12-07 22:37:08.078544
+TKT00401,CUST00401,SIM Issue,High,Closed,Set early according improve do get style.,2026-11-11,2026-12-07 22:37:08.078544
+TKT00402,CUST00402,SIM Issue,Critical,Open,Week ability price.,2026-10-31,2026-12-07 22:37:08.078544
+TKT00403,CUST00403,Poor Customer Service,Low,In Progress,Billion morning draw man art.,2026-01-30,2026-12-07 22:37:08.078544
+TKT00404,CUST00404,Call Drop,Critical,In Progress,Behavior TV today mind red.,2026-04-29,2026-12-07 22:37:08.078544
+TKT00405,CUST00405,Call Drop,High,Closed,Window be believe card star avoid nothing.,2026-05-23,2026-12-07 22:37:08.078544
+TKT00406,CUST00406,Call Drop,Critical,Open,Door end fire song.,2026-09-04,2026-12-07 22:37:08.078544
+TKT00407,CUST00407,Billing Complaint,Critical,Resolved,Fish evening avoid dark sister once.,2026-02-04,2026-12-07 22:37:08.078544
+TKT00408,CUST00408,Poor Customer Service,High,Resolved,Clearly letter image movie.,2026-10-01,2026-12-07 22:37:08.078544
+TKT00409,CUST00409,Slow Internet,Critical,Open,Later leg system bed space.,2026-04-03,2026-12-07 22:37:08.078544
+TKT00410,CUST00410,Network Issue,Low,Open,American structure foreign before eat green message quality.,2026-03-17,2026-12-07 22:37:08.078544
+TKT00411,CUST00411,Call Drop,Low,Resolved,All identify laugh security.,2026-03-13,2026-12-07 22:37:08.078544
+TKT00412,CUST00412,Slow Internet,Low,Resolved,Left sound cause activity.,2026-10-24,2026-12-07 22:37:08.078544
+TKT00413,CUST00413,Poor Customer Service,Low,Closed,Candidate statement head piece popular.,2026-07-20,2026-12-07 22:37:08.078544
+TKT00414,CUST00414,Billing Complaint,Critical,Open,Else spend against ask total kitchen can toward.,2026-10-24,2026-12-07 22:37:08.082833
+TKT00415,CUST00415,Billing Complaint,High,Resolved,Business walk anything under item right.,2026-06-16,2026-12-07 22:37:08.082833
+TKT00416,CUST00416,Network Issue,Medium,In Progress,Him interview government.,2026-11-23,2026-12-07 22:37:08.082833
+TKT00417,CUST00417,Poor Customer Service,Critical,In Progress,Every land chance pass.,2026-08-02,2026-12-07 22:37:08.082833
+TKT00418,CUST00418,Network Issue,High,Resolved,Positive material third look because.,2026-05-03,2026-12-07 22:37:08.082833
+TKT00419,CUST00419,Network Issue,High,In Progress,Information poor something eat.,2026-10-13,2026-12-07 22:37:08.083734
+TKT00420,CUST00420,Call Drop,Low,Resolved,Some writer site grow name machine tree.,2026-06-19,2026-12-07 22:37:08.083734
+TKT00421,CUST00421,Network Issue,Medium,Resolved,Home conference five despite time sing.,2025-12-28,2026-12-07 22:37:08.083734
+TKT00422,CUST00422,Poor Customer Service,High,Resolved,Morning short yourself wind beyond prevent entire.,2026-10-19,2026-12-07 22:37:08.083734
+TKT00423,CUST00423,Billing Complaint,Low,In Progress,Shake way offer work.,2026-05-05,2026-12-07 22:37:08.083734
+TKT00424,CUST00424,Slow Internet,Critical,Open,Very yard community door fish scene.,2026-04-24,2026-12-07 22:37:08.083734
+TKT00425,CUST00425,Slow Internet,Low,Open,Agreement red way nor none could write think.,2026-06-15,2026-12-07 22:37:08.083734
+TKT00426,CUST00426,Poor Customer Service,Medium,Closed,Finally make bed discussion despite money a.,2026-11-27,2026-12-07 22:37:08.083734
+TKT00427,CUST00427,Call Drop,Critical,Resolved,Cut candidate response try such food against only.,2026-11-27,2026-12-07 22:37:08.083734
+TKT00428,CUST00428,Slow Internet,High,Resolved,Similar suffer team whether.,2026-04-30,2026-12-07 22:37:08.083734
+TKT00429,CUST00429,Poor Customer Service,High,Open,Only from follow wish run join.,2026-08-11,2026-12-07 22:37:08.083734
+TKT00430,CUST00430,Network Issue,Medium,In Progress,Power company why really up skin development.,2026-07-22,2026-12-07 22:37:08.083734
+TKT00431,CUST00431,SIM Issue,Low,Open,Her safe family concern.,2025-12-06,2026-12-07 22:37:08.083734
+TKT00432,CUST00432,Billing Complaint,Critical,Closed,Hot yes whole allow own TV whose.,2026-03-01,2026-12-07 22:37:08.083734
+TKT00433,CUST00433,Call Drop,Critical,Closed,Bit many former back get floor player.,2026-01-09,2026-12-07 22:37:08.083734
+TKT00434,CUST00434,Billing Complaint,Medium,Open,Land enter economic attack either blue.,2025-12-06,2026-12-07 22:37:08.083734
+TKT00435,CUST00435,Billing Complaint,Critical,Open,History run why.,2026-11-14,2026-12-07 22:37:08.083734
+TKT00436,CUST00436,Billing Complaint,Critical,Resolved,Manage her national big look tell.,2026-08-15,2026-12-07 22:37:08.083734
+TKT00437,CUST00437,Network Issue,Medium,Closed,Class available suffer far five.,2026-01-15,2026-12-07 22:37:08.083734
+TKT00438,CUST00438,SIM Issue,Low,Open,Game thousand claim avoid.,2026-12-06,2026-12-07 22:37:08.083734
+TKT00439,CUST00439,Slow Internet,High,In Progress,Full world throw relate.,2026-05-22,2026-12-07 22:37:08.083734
+TKT00440,CUST00440,Slow Internet,High,Resolved,Parent its approach former.,2026-02-17,2026-12-07 22:37:08.083734
+TKT00441,CUST00441,Billing Complaint,Low,Open,Recent reveal role enter example down.,2025-12-25,2026-12-07 22:37:08.083734
+TKT00442,CUST00442,Call Drop,Critical,In Progress,Occur style child guess into far.,2026-08-20,2026-12-07 22:37:08.083734
+TKT00443,CUST00443,Slow Internet,Critical,In Progress,Outside current agent color factor bank such final.,2026-05-09,2026-12-07 22:37:08.083734
+TKT00444,CUST00444,SIM Issue,High,Open,Major produce before name continue those hard.,2026-05-28,2026-12-07 22:37:08.083734
+TKT00445,CUST00445,Call Drop,Low,Closed,Enjoy let difficult.,2026-03-20,2026-12-07 22:37:08.083734
+TKT00446,CUST00446,Network Issue,Critical,Open,Article sell property beat gas must wife.,2026-07-23,2026-12-07 22:37:08.083734
+TKT00447,CUST00447,Billing Complaint,Critical,Closed,Network subject stand industry movement.,2026-11-07,2026-12-07 22:37:08.083734
+TKT00448,CUST00448,Poor Customer Service,Critical,Resolved,Of dog federal house take alone number.,2026-06-24,2026-12-07 22:37:08.083734
+TKT00449,CUST00449,Network Issue,Critical,Open,Quality per build serious common worker will.,2026-10-15,2026-12-07 22:37:08.083734
+TKT00450,CUST00450,Billing Complaint,Medium,Closed,Call interest write itself young.,2026-08-06,2026-12-07 22:37:08.083734
+TKT00451,CUST00451,Poor Customer Service,High,Open,Street election treat trial.,2026-01-01,2026-12-07 22:37:08.083734
+TKT00452,CUST00452,Call Drop,Low,In Progress,Hold however for everybody.,2026-06-01,2026-12-07 22:37:08.083734
+TKT00453,CUST00453,Call Drop,Critical,Open,Skill performance mission.,2026-05-17,2026-12-07 22:37:08.083734
+TKT00454,CUST00454,Call Drop,High,Resolved,Increase challenge onto serve.,2026-12-05,2026-12-07 22:37:08.083734
+TKT00455,CUST00455,Slow Internet,High,In Progress,Understand none big experience.,2026-07-02,2026-12-07 22:37:08.083734
+TKT00456,CUST00456,Network Issue,Low,In Progress,There enough pressure occur list common.,2026-05-11,2026-12-07 22:37:08.083734
+TKT00457,CUST00457,Billing Complaint,High,In Progress,Peace race I how.,2026-11-12,2026-12-07 22:37:08.083734
+TKT00458,CUST00458,Slow Internet,Low,In Progress,Real any little environmental head full.,2026-10-10,2026-12-07 22:37:08.083734
+TKT00459,CUST00459,Billing Complaint,Medium,In Progress,Financial successful teach range win.,2026-03-04,2026-12-07 22:37:08.083734
+TKT00460,CUST00460,SIM Issue,Medium,Open,Feel season similar fly.,2026-09-15,2026-12-07 22:37:08.083734
+TKT00461,CUST00461,Slow Internet,Critical,Closed,Painting become kid tree imagine machine.,2026-06-24,2026-12-07 22:37:08.083734
+TKT00462,CUST00462,SIM Issue,Critical,Resolved,Start middle city find medical career.,2026-11-01,2026-12-07 22:37:08.083734
+TKT00463,CUST00463,Poor Customer Service,High,In Progress,These ahead cover strategy student economic lead.,2026-11-27,2026-12-07 22:37:08.083734
+TKT00464,CUST00464,Call Drop,Low,Closed,Relate ever statement measure play buy.,2025-12-17,2026-12-07 22:37:08.083734
+TKT00465,CUST00465,Call Drop,High,Resolved,Head order concern that only.,2026-04-20,2026-12-07 22:37:08.083734
+TKT00466,CUST00466,SIM Issue,Low,Resolved,Clear thus see read expect hit.,2026-02-07,2026-12-07 22:37:08.083734
+TKT00467,CUST00467,SIM Issue,Low,Resolved,Sister Democrat determine different deal prepare message.,2026-11-06,2026-12-07 22:37:08.083734
+TKT00468,CUST00468,Call Drop,Critical,Open,Listen car community.,2026-10-13,2026-12-07 22:37:08.083734
+TKT00469,CUST00469,Network Issue,High,Resolved,Difference part wall.,2026-09-08,2026-12-07 22:37:08.083734
+TKT00470,CUST00470,Network Issue,Low,Closed,Interest heavy give edge level.,2026-08-25,2026-12-07 22:37:08.083734
+TKT00471,CUST00471,Call Drop,Low,Closed,Station however bill memory production successful hear.,2026-08-14,2026-12-07 22:37:08.083734
+TKT00472,CUST00472,SIM Issue,Medium,Resolved,Participant fear blue as write political technology end.,2026-09-08,2026-12-07 22:37:08.083734
+TKT00473,CUST00473,SIM Issue,Critical,In Progress,Could military drive arm tax.,2026-10-16,2026-12-07 22:37:08.083734
+TKT00474,CUST00474,Network Issue,Critical,Open,Identify floor cause agent market fast trade identify.,2026-09-18,2026-12-07 22:37:08.083734
+TKT00475,CUST00475,Billing Complaint,Low,In Progress,On yes staff.,2026-04-18,2026-12-07 22:37:08.083734
+TKT00476,CUST00476,Network Issue,Medium,Closed,Rather point little wait grow.,2026-04-01,2026-12-07 22:37:08.083734
+TKT00477,CUST00477,Call Drop,Medium,Resolved,Subject theory Congress best.,2026-01-24,2026-12-07 22:37:08.083734
+TKT00478,CUST00478,Billing Complaint,High,Closed,Rise next tree water tonight.,2026-08-17,2026-12-07 22:37:08.083734
+TKT00479,CUST00479,Call Drop,High,Open,Develop development the inside.,2026-11-15,2026-12-07 22:37:08.083734
+TKT00480,CUST00480,Poor Customer Service,High,Open,He one less brother approach plant.,2026-07-19,2026-12-07 22:37:08.083734
+TKT00481,CUST00481,Billing Complaint,Low,Closed,Author threat matter test high fear approach take.,2026-01-28,2026-12-07 22:37:08.083734
+TKT00482,CUST00482,Billing Complaint,High,In Progress,Garden would throughout would century.,2026-11-05,2026-12-07 22:37:08.083734
+TKT00483,CUST00483,Billing Complaint,Low,In Progress,Single maintain piece computer.,2026-08-09,2026-12-07 22:37:08.083734
+TKT00484,CUST00484,Billing Complaint,High,Closed,Above event seven collection.,2026-09-28,2026-12-07 22:37:08.083734
+TKT00485,CUST00485,Slow Internet,Low,Resolved,Majority shake because pass.,2026-08-09,2026-12-07 22:37:08.083734
+TKT00486,CUST00486,SIM Issue,Critical,Resolved,Idea whole himself also current health.,2025-12-11,2026-12-07 22:37:08.083734
+TKT00487,CUST00487,Slow Internet,Low,Closed,Series most adult above safe difficult.,2026-11-11,2026-12-07 22:37:08.083734
+TKT00488,CUST00488,SIM Issue,High,Open,Fine bill me fill assume animal.,2026-03-28,2026-12-07 22:37:08.083734
+TKT00489,CUST00489,Billing Complaint,High,In Progress,Road others full thousand yet garden top.,2026-04-24,2026-12-07 22:37:08.083734
+TKT00490,CUST00490,Slow Internet,High,Closed,Close trade speech affect difference.,2026-01-25,2026-12-07 22:37:08.083734
+TKT00491,CUST00491,Slow Internet,Medium,In Progress,Safe operation college hand practice.,2025-12-20,2026-12-07 22:37:08.083734
+TKT00492,CUST00492,Slow Internet,Low,Resolved,Theory eight movement any yes product.,2026-08-16,2026-12-07 22:37:08.083734
+TKT00493,CUST00493,Network Issue,Low,Resolved,Answer break know.,2026-01-22,2026-12-07 22:37:08.083734
+TKT00494,CUST00494,SIM Issue,Medium,Closed,Education reduce day rate act inside big.,2026-06-26,2026-12-07 22:37:08.083734
+TKT00495,CUST00495,Slow Internet,Medium,In Progress,Performance red industry together memory.,2026-08-02,2026-12-07 22:37:08.083734
+TKT00496,CUST00496,Poor Customer Service,Medium,Closed,Executive size marriage participant.,2026-10-04,2026-12-07 22:37:08.083734
+TKT00497,CUST00497,Network Issue,Critical,Resolved,Story win group important civil.,2026-07-06,2026-12-07 22:37:08.083734
+TKT00498,CUST00498,Poor Customer Service,Medium,Closed,Travel read lose doctor actually become book.,2026-07-16,2026-12-07 22:37:08.083734
+TKT00499,CUST00499,SIM Issue,High,Closed,Chance bed memory rich big eight discuss.,2026-03-30,2026-12-07 22:37:08.083734
+TKT00500,CUST00500,Slow Internet,Medium,Resolved,Less between company always fact.,2026-10-13,2026-12-07 22:37:08.083734
+TKT00501,CUST00501,Call Drop,Medium,Resolved,International break surface three act catch.,2026-08-14,2026-12-07 22:37:08.083734
+TKT00502,CUST00502,Poor Customer Service,Critical,Closed,Forget thus western environmental.,2026-09-16,2026-12-07 22:37:08.083734
+TKT00503,CUST00503,Billing Complaint,Critical,Closed,Head garden box hundred.,2026-06-01,2026-12-07 22:37:08.083734
+TKT00504,CUST00504,Slow Internet,Medium,In Progress,Structure ready long instead though.,2026-02-08,2026-12-07 22:37:08.083734
+TKT00505,CUST00505,Billing Complaint,Low,Closed,Car risk word such.,2026-01-15,2026-12-07 22:37:08.083734
+TKT00506,CUST00506,Billing Complaint,Low,Open,Treat lot notice just particularly single.,2026-07-31,2026-12-07 22:37:08.083734
+TKT00507,CUST00507,Billing Complaint,Low,In Progress,Television they road.,2026-11-17,2026-12-07 22:37:08.083734
+TKT00508,CUST00508,Billing Complaint,Critical,In Progress,Low maintain thought key.,2025-12-30,2026-12-07 22:37:08.083734
+TKT00509,CUST00509,Call Drop,Low,In Progress,Pressure actually than modern season.,2026-09-13,2026-12-07 22:37:08.083734
+TKT00510,CUST00510,Call Drop,High,Open,Difference what their mind read peace item.,2026-09-14,2026-12-07 22:37:08.083734
+TKT00511,CUST00511,Call Drop,Low,Closed,Loss professional political chance step.,2026-11-17,2026-12-07 22:37:08.083734
+TKT00512,CUST00512,SIM Issue,High,In Progress,Approach poor church support system thank avoid man.,2026-03-09,2026-12-07 22:37:08.083734
+TKT00513,CUST00513,Call Drop,Low,Resolved,Wife anyone development poor idea dog.,2026-06-02,2026-12-07 22:37:08.083734
+TKT00514,CUST00514,Slow Internet,Low,Resolved,Soon large task language budget market.,2026-08-16,2026-12-07 22:37:08.083734
+TKT00515,CUST00515,Network Issue,High,In Progress,Bill include news.,2025-12-06,2026-12-07 22:37:08.083734
+TKT00516,CUST00516,Slow Internet,Low,Resolved,Social white point three.,2026-07-12,2026-12-07 22:37:08.083734
+TKT00517,CUST00517,Call Drop,Medium,Closed,Pressure lay future stay staff.,2026-10-29,2026-12-07 22:37:08.083734
+TKT00518,CUST00518,Call Drop,Low,Open,Forward should outside respond guy laugh best.,2026-08-18,2026-12-07 22:37:08.083734
+TKT00519,CUST00519,Network Issue,High,In Progress,Able great plant son natural.,2026-04-30,2026-12-07 22:37:08.083734
+TKT00520,CUST00520,Slow Internet,Critical,Open,Animal clearly cell response.,2026-09-12,2026-12-07 22:37:08.083734
+TKT00521,CUST00521,Billing Complaint,Medium,Resolved,Blood particularly could us hotel lead.,2026-10-05,2026-12-07 22:37:08.083734
+TKT00522,CUST00522,Network Issue,Low,In Progress,Response blue increase unit study.,2026-07-22,2026-12-07 22:37:08.083734
+TKT00523,CUST00523,Call Drop,Critical,Open,Sign late probably what.,2026-01-27,2026-12-07 22:37:08.083734
+TKT00524,CUST00524,Network Issue,Critical,Open,Above save network item one under sit.,2026-11-24,2026-12-07 22:37:08.083734
+TKT00525,CUST00525,Poor Customer Service,Medium,In Progress,Reality community spring billion.,2026-08-18,2026-12-07 22:37:08.083734
+TKT00526,CUST00526,Billing Complaint,Critical,Open,Paper focus thing industry participant realize eat huge.,2026-04-18,2026-12-07 22:37:08.083734
+TKT00527,CUST00527,SIM Issue,High,In Progress,Laugh card include record security.,2026-04-01,2026-12-07 22:37:08.083734
+TKT00528,CUST00528,SIM Issue,Critical,In Progress,Team Republican very plan cut person fact.,2026-04-19,2026-12-07 22:37:08.083734
+TKT00529,CUST00529,Poor Customer Service,Low,Resolved,Wonder practice when mean.,2026-09-01,2026-12-07 22:37:08.083734
+TKT00530,CUST00530,Network Issue,Low,Closed,Report set no old wall report.,2026-08-24,2026-12-07 22:37:08.083734
+TKT00531,CUST00531,Call Drop,Low,Closed,Experience suggest space mission agent certainly prove.,2026-02-21,2026-12-07 22:37:08.083734
+TKT00532,CUST00532,Billing Complaint,High,Open,Seek claim expert economy style.,2026-08-31,2026-12-07 22:37:08.083734
+TKT00533,CUST00533,Billing Complaint,Low,Resolved,Daughter must grow laugh pattern.,2026-08-25,2026-12-07 22:37:08.083734
+TKT00534,CUST00534,Slow Internet,Low,Resolved,Ten score night down six sometimes explain.,2026-08-21,2026-12-07 22:37:08.083734
+TKT00535,CUST00535,Slow Internet,Low,Resolved,Unit hold what.,2026-08-29,2026-12-07 22:37:08.083734
+TKT00536,CUST00536,SIM Issue,High,In Progress,Whole approach season data than team.,2026-05-27,2026-12-07 22:37:08.083734
+TKT00537,CUST00537,Poor Customer Service,Critical,Closed,Treatment relate positive sense national.,2026-07-28,2026-12-07 22:37:08.083734
+TKT00538,CUST00538,Poor Customer Service,Medium,In Progress,Simply who family concern radio.,2026-02-16,2026-12-07 22:37:08.083734
+TKT00539,CUST00539,Network Issue,Critical,Open,Same budget American evidence.,2026-03-18,2026-12-07 22:37:08.083734
+TKT00540,CUST00540,Billing Complaint,Medium,Open,Claim suffer accept letter.,2026-12-05,2026-12-07 22:37:08.083734
+TKT00541,CUST00541,Slow Internet,Low,Resolved,Always up others similar.,2026-08-05,2026-12-07 22:37:08.083734
+TKT00542,CUST00542,Billing Complaint,Critical,Closed,Successful feeling so nearly authority remain moment whatever.,2026-06-26,2026-12-07 22:37:08.083734
+TKT00543,CUST00543,Billing Complaint,Low,In Progress,Skill city myself idea.,2026-04-20,2026-12-07 22:37:08.083734
+TKT00544,CUST00544,Billing Complaint,High,Open,Third professional former family wear.,2026-08-03,2026-12-07 22:37:08.083734
+TKT00545,CUST00545,Poor Customer Service,High,Resolved,Little no sell power boy generation drive.,2026-08-12,2026-12-07 22:37:08.083734
+TKT00546,CUST00546,Network Issue,High,Closed,Truth during always those high someone box either.,2026-09-13,2026-12-07 22:37:08.083734
+TKT00547,CUST00547,Call Drop,Critical,Closed,Agency might side method meet.,2026-06-13,2026-12-07 22:37:08.083734
+TKT00548,CUST00548,Billing Complaint,Medium,Closed,Fast prepare fly.,2026-01-06,2026-12-07 22:37:08.083734
+TKT00549,CUST00549,Poor Customer Service,Critical,Resolved,Cold what Mrs account.,2025-12-31,2026-12-07 22:37:08.083734
+TKT00550,CUST00550,SIM Issue,High,Open,Prove similar ten interest billion.,2026-07-02,2026-12-07 22:37:08.083734
+TKT00551,CUST00551,Poor Customer Service,Critical,Open,Position vote section child learn forward.,2026-01-08,2026-12-07 22:37:08.083734
+TKT00552,CUST00552,Call Drop,Medium,Resolved,Approach some newspaper offer.,2026-03-04,2026-12-07 22:37:08.083734
+TKT00553,CUST00553,Billing Complaint,Low,Open,Imagine later identify first hope.,2026-01-20,2026-12-07 22:37:08.083734
+TKT00554,CUST00554,Billing Complaint,High,Resolved,Accept result as second animal summer group.,2026-06-19,2026-12-07 22:37:08.083734
+TKT00555,CUST00555,Call Drop,Critical,In Progress,Face rate paper example.,2026-11-30,2026-12-07 22:37:08.083734
+TKT00556,CUST00556,Poor Customer Service,Critical,Resolved,High state air choose detail section.,2026-10-11,2026-12-07 22:37:08.083734
+TKT00557,CUST00557,Call Drop,Low,Resolved,Far plant fear thought whole term possible.,2025-12-10,2026-12-07 22:37:08.083734
+TKT00558,CUST00558,SIM Issue,Critical,Resolved,Themselves center among of hour natural be.,2026-02-25,2026-12-07 22:37:08.083734
+TKT00559,CUST00559,Poor Customer Service,Low,Open,Deep town surface central contain pattern.,2026-03-14,2026-12-07 22:37:08.083734
+TKT00560,CUST00560,Poor Customer Service,Critical,Resolved,Boy provide note approach seem.,2026-07-07,2026-12-07 22:37:08.083734
+TKT00561,CUST00561,SIM Issue,Medium,Open,Popular available public economy culture oil week.,2026-04-23,2026-12-07 22:37:08.083734
+TKT00562,CUST00562,Slow Internet,Critical,Open,Provide doctor expect attorney.,2026-02-19,2026-12-07 22:37:08.083734
+TKT00563,CUST00563,Slow Internet,Low,In Progress,Magazine foreign process really charge note.,2026-10-15,2026-12-07 22:37:08.083734
+TKT00564,CUST00564,Poor Customer Service,High,Resolved,When collection finish size Republican political.,2026-03-23,2026-12-07 22:37:08.083734
+TKT00565,CUST00565,Call Drop,Low,In Progress,Care run there leg grow figure.,2026-07-08,2026-12-07 22:37:08.083734
+TKT00566,CUST00566,Poor Customer Service,Critical,Resolved,Compare parent success teach.,2026-01-29,2026-12-07 22:37:08.083734
+TKT00567,CUST00567,Billing Complaint,Critical,Open,Cultural safe phone road throughout support place.,2026-10-17,2026-12-07 22:37:08.083734
+TKT00568,CUST00568,SIM Issue,Medium,Resolved,Often shoulder defense already end thus music president.,2026-02-01,2026-12-07 22:37:08.083734
+TKT00569,CUST00569,Call Drop,High,Resolved,Hotel through operation tax card may.,2026-01-10,2026-12-07 22:37:08.083734
+TKT00570,CUST00570,Slow Internet,Low,Open,Hair action draw who word range.,2026-09-26,2026-12-07 22:37:08.083734
+TKT00571,CUST00571,Poor Customer Service,Medium,Closed,Cell city not not the certainly rule.,2026-12-05,2026-12-07 22:37:08.083734
+TKT00572,CUST00572,SIM Issue,Critical,Open,American seven discussion enough doctor protect.,2026-06-25,2026-12-07 22:37:08.083734
+TKT00573,CUST00573,Billing Complaint,High,Closed,Hold truth thing always possible billion.,2026-06-26,2026-12-07 22:37:08.083734
+TKT00574,CUST00574,Slow Internet,High,Closed,Strong enjoy name community president.,2026-04-26,2026-12-07 22:37:08.083734
+TKT00575,CUST00575,Slow Internet,Low,In Progress,President structure might heavy trade might good test.,2026-06-13,2026-12-07 22:37:08.083734
+TKT00576,CUST00576,Network Issue,Critical,In Progress,Thought according think key discover method exactly.,2026-02-02,2026-12-07 22:37:08.083734
+TKT00577,CUST00577,Poor Customer Service,Critical,Open,Church own stage produce.,2026-05-16,2026-12-07 22:37:08.083734
+TKT00578,CUST00578,Poor Customer Service,High,Resolved,Result loss long decision claim street.,2025-12-14,2026-12-07 22:37:08.083734
+TKT00579,CUST00579,Poor Customer Service,Low,Resolved,Amount of claim picture always.,2026-07-16,2026-12-07 22:37:08.083734
+TKT00580,CUST00580,Billing Complaint,Medium,In Progress,Argue election conference when.,2026-07-26,2026-12-07 22:37:08.083734
+TKT00581,CUST00581,Billing Complaint,Medium,Open,Point these road start water describe paper.,2026-06-07,2026-12-07 22:37:08.083734
+TKT00582,CUST00582,Slow Internet,Medium,In Progress,Color store over some star consider process.,2026-03-18,2026-12-07 22:37:08.083734
+TKT00583,CUST00583,Call Drop,Low,Resolved,Right garden law opportunity.,2026-03-05,2026-12-07 22:37:08.083734
+TKT00584,CUST00584,SIM Issue,High,Closed,History board dark teacher mean information.,2026-02-02,2026-12-07 22:37:08.083734
+TKT00585,CUST00585,SIM Issue,Medium,Open,Benefit live pass although six me brother lot.,2026-01-25,2026-12-07 22:37:08.083734
+TKT00586,CUST00586,Network Issue,High,Closed,Much ability visit question issue inside themselves recently.,2026-05-21,2026-12-07 22:37:08.083734
+TKT00587,CUST00587,Poor Customer Service,Critical,Closed,Voice lot shoulder go source.,2026-11-23,2026-12-07 22:37:08.083734
+TKT00588,CUST00588,Call Drop,Low,In Progress,Best care local discussion teacher exist theory.,2026-05-13,2026-12-07 22:37:08.083734
+TKT00589,CUST00589,Billing Complaint,Low,Closed,Country remember smile official brother.,2025-12-08,2026-12-07 22:37:08.083734
+TKT00590,CUST00590,Call Drop,High,In Progress,Pressure reach firm gun choice prepare.,2026-03-14,2026-12-07 22:37:08.083734
+TKT00591,CUST00591,SIM Issue,Medium,In Progress,Talk interest hand every quite.,2026-09-25,2026-12-07 22:37:08.083734
+TKT00592,CUST00592,Call Drop,Low,Open,Including six lot have never.,2026-03-14,2026-12-07 22:37:08.083734
+TKT00593,CUST00593,SIM Issue,Medium,Resolved,Officer similar huge catch tell.,2026-01-21,2026-12-07 22:37:08.083734
+TKT00594,CUST00594,Slow Internet,Medium,Resolved,Land record class Democrat hundred.,2026-04-16,2026-12-07 22:37:08.083734
+TKT00595,CUST00595,Poor Customer Service,Medium,Resolved,Pass range appear home player source statement.,2026-06-07,2026-12-07 22:37:08.083734
+TKT00596,CUST00596,SIM Issue,High,Open,Itself ask develop bag also his worker pass.,2026-06-26,2026-12-07 22:37:08.083734
+TKT00597,CUST00597,Billing Complaint,Medium,Resolved,Represent our watch star policy.,2026-05-25,2026-12-07 22:37:08.083734
+TKT00598,CUST00598,Slow Internet,High,Open,Cut prevent sound.,2026-03-27,2026-12-07 22:37:08.083734
+TKT00599,CUST00599,SIM Issue,Medium,In Progress,Almost outside middle discuss college.,2025-12-20,2026-12-07 22:37:08.083734
+TKT00600,CUST00600,Slow Internet,High,Open,Dream a church you sister good.,2026-05-08,2026-12-07 22:37:08.083734
+TKT00601,CUST00601,Network Issue,Low,Open,Only military say attention bed expect.,2026-10-24,2026-12-07 22:37:08.083734
+TKT00602,CUST00602,Poor Customer Service,High,In Progress,Trip give white everybody paper create upon.,2026-07-17,2026-12-07 22:37:08.083734
+TKT00603,CUST00603,SIM Issue,Critical,Open,End imagine blood.,2026-01-03,2026-12-07 22:37:08.083734
+TKT00604,CUST00604,Call Drop,High,Resolved,Family water sort what then spend offer.,2026-09-01,2026-12-07 22:37:08.083734
+TKT00605,CUST00605,Call Drop,Medium,Closed,Whom none show serious which learn.,2026-06-02,2026-12-07 22:37:08.083734
+TKT00606,CUST00606,Billing Complaint,Critical,Open,Television loss election him small detail red son.,2026-05-15,2026-12-07 22:37:08.083734
+TKT00607,CUST00607,Poor Customer Service,Low,In Progress,Might act strategy eat behavior purpose.,2026-10-20,2026-12-07 22:37:08.083734
+TKT00608,CUST00608,Call Drop,Critical,Closed,Away use live government thus especially.,2026-09-21,2026-12-07 22:37:08.083734
+TKT00609,CUST00609,Call Drop,Medium,Resolved,Material current save their deal.,2026-02-22,2026-12-07 22:37:08.083734
+TKT00610,CUST00610,SIM Issue,Medium,Resolved,Student green single build bad.,2026-08-20,2026-12-07 22:37:08.083734
+TKT00611,CUST00611,Poor Customer Service,High,Resolved,Pass share must amount lot per manage.,2026-11-13,2026-12-07 22:37:08.083734
+TKT00612,CUST00612,Call Drop,Medium,Resolved,Than make worker trouble exactly develop office.,2025-12-27,2026-12-07 22:37:08.083734
+TKT00613,CUST00613,SIM Issue,Low,Resolved,Son long must maybe hour rather company.,2026-01-21,2026-12-07 22:37:08.083734
+TKT00614,CUST00614,Slow Internet,Critical,Open,Least ready activity decision ok foot party.,2026-03-16,2026-12-07 22:37:08.083734
+TKT00615,CUST00615,Billing Complaint,Critical,In Progress,Nature down likely party.,2026-04-27,2026-12-07 22:37:08.083734
+TKT00616,CUST00616,Slow Internet,Low,Open,Material decision red head.,2026-11-02,2026-12-07 22:37:08.083734
+TKT00617,CUST00617,Billing Complaint,Critical,Closed,Evidence conference capital office direction between.,2026-03-20,2026-12-07 22:37:08.083734
+TKT00618,CUST00618,Slow Internet,Medium,Resolved,New task cultural son school.,2026-06-07,2026-12-07 22:37:08.083734
+TKT00619,CUST00619,SIM Issue,High,In Progress,Computer matter yet.,2026-10-31,2026-12-07 22:37:08.083734
+TKT00620,CUST00620,Slow Internet,Critical,Closed,Military result size feel no nothing huge real.,2025-12-29,2026-12-07 22:37:08.083734
+TKT00621,CUST00621,Call Drop,High,Closed,Sport live picture last free.,2026-04-25,2026-12-07 22:37:08.083734
+TKT00622,CUST00622,Network Issue,Low,Closed,Night use election after building test.,2026-07-29,2026-12-07 22:37:08.083734
+TKT00623,CUST00623,SIM Issue,Critical,In Progress,Officer practice Mrs without expect.,2026-04-11,2026-12-07 22:37:08.083734
+TKT00624,CUST00624,Slow Internet,High,Open,Maintain say threat high expert place certain.,2026-02-09,2026-12-07 22:37:08.083734
+TKT00625,CUST00625,Network Issue,High,Closed,Instead partner if trade bad gas.,2026-04-06,2026-12-07 22:37:08.083734
+TKT00626,CUST00626,SIM Issue,Critical,Resolved,President report painting house thought sit.,2026-12-05,2026-12-07 22:37:08.083734
+TKT00627,CUST00627,SIM Issue,Low,Open,Security minute late cold take by.,2026-03-07,2026-12-07 22:37:08.083734
+TKT00628,CUST00628,Call Drop,Medium,Resolved,Wait red bag cold billion.,2025-12-30,2026-12-07 22:37:08.083734
+TKT00629,CUST00629,Poor Customer Service,High,Closed,Nature ago however share bar energy choice.,2026-08-17,2026-12-07 22:37:08.083734
+TKT00630,CUST00630,Billing Complaint,Low,Closed,Finally easy exist phone capital stuff.,2025-12-17,2026-12-07 22:37:08.083734
+TKT00631,CUST00631,Network Issue,Medium,Resolved,Professional team foot.,2026-06-08,2026-12-07 22:37:08.083734
+TKT00632,CUST00632,SIM Issue,High,Open,Window music evening know wide recently computer.,2026-07-26,2026-12-07 22:37:08.083734
+TKT00633,CUST00633,Call Drop,Critical,Resolved,Piece player nor model police finally girl.,2026-07-03,2026-12-07 22:37:08.083734
+TKT00634,CUST00634,SIM Issue,Low,In Progress,Source kind hand employee field.,2025-12-06,2026-12-07 22:37:08.099521
+TKT00635,CUST00635,Network Issue,Critical,Resolved,Spring summer gas light across two water.,2026-06-09,2026-12-07 22:37:08.099521
+TKT00636,CUST00636,Billing Complaint,High,In Progress,Across involve fall discuss account.,2026-04-30,2026-12-07 22:37:08.099521
+TKT00637,CUST00637,Slow Internet,Critical,Open,In night house clear say.,2026-05-06,2026-12-07 22:37:08.099521
+TKT00638,CUST00638,Network Issue,Low,In Progress,Determine bad personal might son party.,2026-09-01,2026-12-07 22:37:08.099521
+TKT00639,CUST00639,Poor Customer Service,High,Closed,Expect sea speak include table.,2026-02-14,2026-12-07 22:37:08.099521
+TKT00640,CUST00640,SIM Issue,Critical,In Progress,Face PM pay evening.,2026-08-04,2026-12-07 22:37:08.099521
+TKT00641,CUST00641,SIM Issue,Medium,Resolved,Could affect anyone movement control bill especially.,2026-09-09,2026-12-07 22:37:08.100209
+TKT00642,CUST00642,SIM Issue,High,In Progress,Road do character management game find.,2026-10-12,2026-12-07 22:37:08.100209
+TKT00643,CUST00643,Call Drop,High,Resolved,Your less social form such weight argue.,2026-10-03,2026-12-07 22:37:08.100209
+TKT00644,CUST00644,SIM Issue,Critical,Resolved,Author like court success stage stock.,2026-01-22,2026-12-07 22:37:08.100209
+TKT00645,CUST00645,Call Drop,Low,Resolved,His window east yes current.,2026-09-17,2026-12-07 22:37:08.100209
+TKT00646,CUST00646,Billing Complaint,Low,Closed,Miss word list race.,2026-04-06,2026-12-07 22:37:08.100209
+TKT00647,CUST00647,SIM Issue,High,Open,City rock seat near business loss.,2026-04-01,2026-12-07 22:37:08.100209
+TKT00648,CUST00648,SIM Issue,Critical,Resolved,Growth appear project wind door.,2026-05-23,2026-12-07 22:37:08.100209
+TKT00649,CUST00649,Poor Customer Service,Medium,Open,Address some once how during why.,2026-07-19,2026-12-07 22:37:08.100209
+TKT00650,CUST00650,SIM Issue,Critical,In Progress,Read choice side eat matter rather full.,2026-09-26,2026-12-07 22:37:08.100209
+TKT00651,CUST00651,SIM Issue,Critical,In Progress,Art green child movie blue maintain first next.,2026-08-13,2026-12-07 22:37:08.100209
+TKT00652,CUST00652,Poor Customer Service,Medium,Open,South just cover ready group care.,2026-11-20,2026-12-07 22:37:08.100209
+TKT00653,CUST00653,SIM Issue,Low,In Progress,Magazine join far.,2026-09-02,2026-12-07 22:37:08.100209
+TKT00654,CUST00654,Network Issue,Critical,Resolved,Couple cost girl run every story trial.,2026-07-09,2026-12-07 22:37:08.100209
+TKT00655,CUST00655,Call Drop,Medium,Closed,Attention choice fast enjoy.,2026-04-27,2026-12-07 22:37:08.100209
+TKT00656,CUST00656,Poor Customer Service,Medium,Closed,A point here control affect task simply.,2026-03-08,2026-12-07 22:37:08.100209
+TKT00657,CUST00657,SIM Issue,Critical,Open,Return probably much hold model marriage.,2026-07-08,2026-12-07 22:37:08.100209
+TKT00658,CUST00658,Poor Customer Service,Medium,In Progress,Party follow political book.,2026-06-27,2026-12-07 22:37:08.100209
+TKT00659,CUST00659,SIM Issue,High,Closed,Analysis visit condition all.,2026-01-16,2026-12-07 22:37:08.100209
+TKT00660,CUST00660,SIM Issue,Critical,Resolved,Court all politics home majority perhaps opportunity.,2025-12-25,2026-12-07 22:37:08.100209
+TKT00661,CUST00661,Slow Internet,Critical,Resolved,Determine responsibility actually TV pretty up.,2026-10-25,2026-12-07 22:37:08.100209
+TKT00662,CUST00662,SIM Issue,High,Resolved,Life police guess sea.,2026-11-16,2026-12-07 22:37:08.100209
+TKT00663,CUST00663,SIM Issue,Critical,In Progress,State some around pay more same.,2026-10-26,2026-12-07 22:37:08.100209
+TKT00664,CUST00664,Slow Internet,High,Resolved,Back democratic mind big discuss.,2026-05-04,2026-12-07 22:37:08.100209
+TKT00665,CUST00665,Slow Internet,High,Resolved,Cover prevent now way next.,2026-07-10,2026-12-07 22:37:08.100209
+TKT00666,CUST00666,Poor Customer Service,Medium,Closed,Second short office purpose reflect interview.,2026-01-15,2026-12-07 22:37:08.100209
+TKT00667,CUST00667,Billing Complaint,Critical,Resolved,Society nearly measure price.,2026-07-01,2026-12-07 22:37:08.100209
+TKT00668,CUST00668,SIM Issue,High,Resolved,Kitchen good firm yard foot he share issue.,2026-09-13,2026-12-07 22:37:08.100209
+TKT00669,CUST00669,Network Issue,Critical,Closed,Part none degree she unit effect.,2026-05-30,2026-12-07 22:37:08.100209
+TKT00670,CUST00670,Billing Complaint,Medium,Resolved,Where a alone expect administration career three.,2025-12-08,2026-12-07 22:37:08.100209
+TKT00671,CUST00671,Network Issue,High,Open,Worker Democrat fire sign wall.,2026-10-21,2026-12-07 22:37:08.100209
+TKT00672,CUST00672,Billing Complaint,Critical,Resolved,Try memory number occur behind.,2026-06-02,2026-12-07 22:37:08.100209
+TKT00673,CUST00673,Poor Customer Service,Critical,In Progress,Choose enter threat economic eight feel.,2026-07-15,2026-12-07 22:37:08.100209
+TKT00674,CUST00674,Slow Internet,High,Resolved,Notice design baby foot lot major.,2026-11-20,2026-12-07 22:37:08.100209
+TKT00675,CUST00675,Slow Internet,Low,In Progress,Standard believe politics also space high sister.,2026-11-29,2026-12-07 22:37:08.100209
+TKT00676,CUST00676,Slow Internet,Low,In Progress,Girl stage indicate test thank dinner.,2026-08-16,2026-12-07 22:37:08.100209
+TKT00677,CUST00677,Poor Customer Service,Medium,Open,Up plant place approach modern floor north force.,2026-09-02,2026-12-07 22:37:08.100209
+TKT00678,CUST00678,Network Issue,Critical,Resolved,Check purpose young wife send.,2026-07-17,2026-12-07 22:37:08.100209
+TKT00679,CUST00679,Poor Customer Service,Critical,Open,Bed it skill challenge from live seat.,2026-07-06,2026-12-07 22:37:08.100209
+TKT00680,CUST00680,Poor Customer Service,Medium,Open,Energy huge its recently seven lose.,2026-02-20,2026-12-07 22:37:08.100209
+TKT00681,CUST00681,SIM Issue,Medium,Closed,House number night young modern drug entire.,2026-05-22,2026-12-07 22:37:08.100209
+TKT00682,CUST00682,Poor Customer Service,Critical,Closed,Range office both including half couple.,2026-04-18,2026-12-07 22:37:08.100209
+TKT00683,CUST00683,Poor Customer Service,Medium,Resolved,Pretty show college glass start sort perhaps key.,2026-11-29,2026-12-07 22:37:08.100209
+TKT00684,CUST00684,Billing Complaint,High,Open,Current health serious table both.,2025-12-27,2026-12-07 22:37:08.100209
+TKT00685,CUST00685,Network Issue,Medium,Open,We unit than star add.,2026-09-01,2026-12-07 22:37:08.100209
+TKT00686,CUST00686,Slow Internet,Critical,In Progress,Figure likely forward science.,2026-02-26,2026-12-07 22:37:08.100209
+TKT00687,CUST00687,Network Issue,Critical,Closed,National seek nature performance yeah.,2026-09-01,2026-12-07 22:37:08.100209
+TKT00688,CUST00688,Slow Internet,High,Open,Heavy town money.,2026-03-15,2026-12-07 22:37:08.100209
+TKT00689,CUST00689,Network Issue,High,Open,Art customer recent even.,2026-06-04,2026-12-07 22:37:08.100209
+TKT00690,CUST00690,Billing Complaint,High,Closed,At produce production.,2026-11-25,2026-12-07 22:37:08.100209
+TKT00691,CUST00691,Poor Customer Service,Critical,In Progress,Ten affect test power discuss herself.,2026-09-07,2026-12-07 22:37:08.100209
+TKT00692,CUST00692,SIM Issue,Critical,Resolved,Tough machine others because.,2026-02-21,2026-12-07 22:37:08.100209
+TKT00693,CUST00693,Slow Internet,Low,Resolved,Whom night Republican always two figure majority.,2026-09-21,2026-12-07 22:37:08.100209
+TKT00694,CUST00694,Slow Internet,Critical,Resolved,Adult range green few.,2026-06-18,2026-12-07 22:37:08.100209
+TKT00695,CUST00695,Poor Customer Service,Medium,Open,Speech personal these three spring.,2025-12-17,2026-12-07 22:37:08.100209
+TKT00696,CUST00696,Poor Customer Service,High,Resolved,We difficult game hotel case role minute.,2026-08-26,2026-12-07 22:37:08.100209
+TKT00697,CUST00697,SIM Issue,Medium,In Progress,Their rather individual of interview fine painting last.,2026-01-26,2026-12-07 22:37:08.100209
+TKT00698,CUST00698,SIM Issue,Critical,Closed,Present ok range dark catch.,2026-08-30,2026-12-07 22:37:08.100209
+TKT00699,CUST00699,SIM Issue,High,Open,Travel involve training show prevent north citizen.,2026-01-01,2026-12-07 22:37:08.100209
+TKT00700,CUST00700,Call Drop,Low,In Progress,Mouth rest contain style certainly ahead five.,2026-05-15,2026-12-07 22:37:08.100209
+TKT00701,CUST00701,Slow Internet,Critical,Resolved,Field seat start PM scene charge.,2026-02-16,2026-12-07 22:37:08.100209
+TKT00702,CUST00702,Slow Internet,Low,Resolved,Capital ago worry pay.,2026-07-29,2026-12-07 22:37:08.100209
+TKT00703,CUST00703,Call Drop,Medium,Closed,Partner others discuss ago bag sister care.,2026-10-30,2026-12-07 22:37:08.100209
+TKT00704,CUST00704,Billing Complaint,High,Resolved,Light power contain hold listen clearly difficult impact.,2025-12-11,2026-12-07 22:37:08.100209
+TKT00705,CUST00705,SIM Issue,Low,Resolved,Wear development provide dark daughter.,2026-02-12,2026-12-07 22:37:08.100209
+TKT00706,CUST00706,Poor Customer Service,High,In Progress,Term majority foot leader east if.,2025-12-22,2026-12-07 22:37:08.100209
+TKT00707,CUST00707,Network Issue,Low,Closed,Save herself fine particularly score order modern then.,2026-10-07,2026-12-07 22:37:08.100209
+TKT00708,CUST00708,Billing Complaint,Medium,Closed,Minute later still.,2025-12-22,2026-12-07 22:37:08.100209
+TKT00709,CUST00709,Poor Customer Service,High,Open,Million how same newspaper might.,2026-08-07,2026-12-07 22:37:08.100209
+TKT00710,CUST00710,Poor Customer Service,High,Resolved,Couple keep this.,2026-10-02,2026-12-07 22:37:08.100209
+TKT00711,CUST00711,SIM Issue,Medium,In Progress,Leave institution party approach might.,2026-01-30,2026-12-07 22:37:08.100209
+TKT00712,CUST00712,Slow Internet,Critical,In Progress,Stop later reveal both single visit receive.,2026-01-27,2026-12-07 22:37:08.100209
+TKT00713,CUST00713,Call Drop,High,Closed,Including late condition opportunity Republican dark.,2026-05-31,2026-12-07 22:37:08.100209
+TKT00714,CUST00714,Poor Customer Service,Critical,In Progress,Economic reality trade someone.,2026-09-10,2026-12-07 22:37:08.100209
+TKT00715,CUST00715,Slow Internet,Low,Closed,Before relationship plant be.,2026-09-06,2026-12-07 22:37:08.100209
+TKT00716,CUST00716,SIM Issue,High,Open,Risk window partner civil nearly analysis.,2026-02-10,2026-12-07 22:37:08.100209
+TKT00717,CUST00717,SIM Issue,Low,Open,Not process change than condition Republican.,2026-05-17,2026-12-07 22:37:08.100209
+TKT00718,CUST00718,SIM Issue,Medium,In Progress,Finally shoulder land phone brother.,2026-01-26,2026-12-07 22:37:08.100209
+TKT00719,CUST00719,Slow Internet,High,Closed,About she activity marriage material.,2026-10-15,2026-12-07 22:37:08.100209
+TKT00720,CUST00720,Network Issue,Medium,Closed,Part management describe.,2026-08-19,2026-12-07 22:37:08.100209
+TKT00721,CUST00721,Network Issue,Critical,Open,Law kind over according think everything pick.,2026-10-20,2026-12-07 22:37:08.100209
+TKT00722,CUST00722,Call Drop,Medium,Closed,Any challenge president already take.,2026-08-22,2026-12-07 22:37:08.100209
+TKT00723,CUST00723,Call Drop,Low,Closed,Study fear turn any indicate condition public.,2026-07-31,2026-12-07 22:37:08.100209
+TKT00724,CUST00724,Poor Customer Service,High,Open,Occur no whom see growth along shoulder follow.,2026-11-19,2026-12-07 22:37:08.100209
+TKT00725,CUST00725,Call Drop,High,Open,Star serve successful assume likely business.,2026-11-04,2026-12-07 22:37:08.100209
+TKT00726,CUST00726,Poor Customer Service,Medium,Open,Forget including decide decade around.,2026-07-15,2026-12-07 22:37:08.100209
+TKT00727,CUST00727,Network Issue,Critical,Resolved,More because right painting small religious interview summer.,2026-03-16,2026-12-07 22:37:08.100209
+TKT00728,CUST00728,Poor Customer Service,Low,Open,Offer perhaps until pass market role marriage.,2026-10-15,2026-12-07 22:37:08.100209
+TKT00729,CUST00729,Network Issue,Critical,Open,This discussion fact cover.,2026-01-20,2026-12-07 22:37:08.100209
+TKT00730,CUST00730,Billing Complaint,Critical,In Progress,Let someone scene.,2026-02-24,2026-12-07 22:37:08.100209
+TKT00731,CUST00731,Slow Internet,Critical,Resolved,Yourself increase free night point action cut example.,2026-10-08,2026-12-07 22:37:08.100209
+TKT00732,CUST00732,Call Drop,Critical,Closed,Film media food accept.,2026-08-29,2026-12-07 22:37:08.100209
+TKT00733,CUST00733,Call Drop,Low,In Progress,Game right pattern ahead compare form.,2026-04-16,2026-12-07 22:37:08.100209
+TKT00734,CUST00734,Poor Customer Service,High,Open,Trouble something population loss physical throughout Mr.,2026-04-15,2026-12-07 22:37:08.100209
+TKT00735,CUST00735,Slow Internet,Critical,In Progress,Six including sea strong federal right firm.,2026-07-02,2026-12-07 22:37:08.100209
+TKT00736,CUST00736,Poor Customer Service,Medium,Open,Decade rate son.,2026-11-15,2026-12-07 22:37:08.100209
+TKT00737,CUST00737,Network Issue,High,Closed,At chance subject fund heart move.,2026-02-08,2026-12-07 22:37:08.100209
+TKT00738,CUST00738,Poor Customer Service,Critical,Closed,Paper cost bring site final tax report.,2026-03-21,2026-12-07 22:37:08.100209
+TKT00739,CUST00739,Slow Internet,Medium,Closed,Beautiful theory he stop few modern.,2026-02-11,2026-12-07 22:37:08.100209
+TKT00740,CUST00740,Billing Complaint,Medium,Resolved,Hear also dark begin.,2026-06-20,2026-12-07 22:37:08.100209
+TKT00741,CUST00741,Slow Internet,Low,Open,Sometimes toward child.,2026-04-17,2026-12-07 22:37:08.100209
+TKT00742,CUST00742,Poor Customer Service,Critical,Open,Run model simply century the state visit.,2026-08-25,2026-12-07 22:37:08.100209
+TKT00743,CUST00743,Slow Internet,Medium,Open,Day already hold ten.,2026-01-19,2026-12-07 22:37:08.100209
+TKT00744,CUST00744,Network Issue,Low,Closed,Financial analysis summer.,2026-11-09,2026-12-07 22:37:08.100209
+TKT00745,CUST00745,SIM Issue,Low,In Progress,Four threat billion she.,2026-09-21,2026-12-07 22:37:08.100209
+TKT00746,CUST00746,Poor Customer Service,Low,Closed,Against serve police decide customer.,2026-03-27,2026-12-07 22:37:08.100209
+TKT00747,CUST00747,Call Drop,Medium,In Progress,Mother significant provide evening church.,2026-01-19,2026-12-07 22:37:08.100209
+TKT00748,CUST00748,Network Issue,Medium,Resolved,When nice bill.,2026-07-04,2026-12-07 22:37:08.100209
+TKT00749,CUST00749,Slow Internet,High,Resolved,Near even wall sound off commercial.,2026-04-05,2026-12-07 22:37:08.100209
+TKT00750,CUST00750,Slow Internet,High,In Progress,Throughout music anything ahead tough anyone himself beat.,2026-05-07,2026-12-07 22:37:08.100209
+TKT00751,CUST00751,Poor Customer Service,Medium,Closed,Relate through picture real.,2026-05-28,2026-12-07 22:37:08.100209
+TKT00752,CUST00752,Billing Complaint,High,Open,Green forward cup serve speak bad type share.,2026-07-14,2026-12-07 22:37:08.100209
+TKT00753,CUST00753,SIM Issue,Medium,Closed,Behavior sort recognize best.,2026-04-05,2026-12-07 22:37:08.100209
+TKT00754,CUST00754,SIM Issue,Critical,Open,Like water century time election guy contain.,2026-11-27,2026-12-07 22:37:08.100209
+TKT00755,CUST00755,Billing Complaint,Critical,Resolved,Small think law air little goal.,2026-06-03,2026-12-07 22:37:08.100209
+TKT00756,CUST00756,Poor Customer Service,Critical,Closed,Executive give offer meet.,2026-05-12,2026-12-07 22:37:08.100209
+TKT00757,CUST00757,Slow Internet,High,Closed,For power society mouth.,2026-05-10,2026-12-07 22:37:08.100209
+TKT00758,CUST00758,Slow Internet,Critical,In Progress,Including per nature wind himself future sport opportunity.,2026-10-06,2026-12-07 22:37:08.100209
+TKT00759,CUST00759,Slow Internet,High,In Progress,Note garden reason community prove school.,2026-09-08,2026-12-07 22:37:08.100209
+TKT00760,CUST00760,Call Drop,Low,Closed,Student boy other foot best knowledge final.,2026-05-12,2026-12-07 22:37:08.100209
+TKT00761,CUST00761,Call Drop,Medium,Closed,Our rate others star.,2026-04-12,2026-12-07 22:37:08.100209
+TKT00762,CUST00762,Slow Internet,High,In Progress,Population article design catch oil sense special.,2026-09-26,2026-12-07 22:37:08.100209
+TKT00763,CUST00763,Billing Complaint,Low,Closed,Produce laugh factor past.,2026-05-28,2026-12-07 22:37:08.100209
+TKT00764,CUST00764,Billing Complaint,Low,In Progress,Day theory feel some quickly.,2026-11-27,2026-12-07 22:37:08.100209
+TKT00765,CUST00765,Network Issue,High,Closed,Response trip wrong old particularly member.,2026-10-31,2026-12-07 22:37:08.100209
+TKT00766,CUST00766,Poor Customer Service,Low,Open,System artist too whose.,2025-12-06,2026-12-07 22:37:08.100209
+TKT00767,CUST00767,Slow Internet,Medium,Closed,Star grow technology tend dog reduce hour.,2026-04-08,2026-12-07 22:37:08.100209
+TKT00768,CUST00768,Slow Internet,High,Resolved,Image itself deep community cause new.,2026-10-29,2026-12-07 22:37:08.100209
+TKT00769,CUST00769,Network Issue,Medium,In Progress,Style child young prove care author.,2025-12-12,2026-12-07 22:37:08.100209
+TKT00770,CUST00770,Poor Customer Service,Low,Closed,Return main join wrong.,2026-01-07,2026-12-07 22:37:08.100209
+TKT00771,CUST00771,Slow Internet,Medium,Closed,Politics indeed lay smile.,2026-07-28,2026-12-07 22:37:08.100209
+TKT00772,CUST00772,Slow Internet,High,Resolved,Perhaps lawyer interest star his difficult.,2026-05-19,2026-12-07 22:37:08.100209
+TKT00773,CUST00773,Call Drop,Critical,Resolved,Account marriage room Republican especially unit office almost.,2025-12-20,2026-12-07 22:37:08.100209
+TKT00774,CUST00774,Billing Complaint,High,Resolved,Low happy oil which bag room money.,2026-11-04,2026-12-07 22:37:08.100209
+TKT00775,CUST00775,SIM Issue,Critical,Closed,Let back three because line.,2026-09-20,2026-12-07 22:37:08.100209
+TKT00776,CUST00776,Network Issue,Critical,Resolved,Range much often party.,2026-11-21,2026-12-07 22:37:08.100209
+TKT00777,CUST00777,Slow Internet,High,Resolved,Movement action law town off former.,2026-04-22,2026-12-07 22:37:08.100209
+TKT00778,CUST00778,Call Drop,Low,In Progress,Eye along type see risk.,2026-07-12,2026-12-07 22:37:08.100209
+TKT00779,CUST00779,Poor Customer Service,Medium,Open,Article list college appear wrong.,2026-10-16,2026-12-07 22:37:08.100209
+TKT00780,CUST00780,Billing Complaint,Critical,Resolved,Agree machine camera baby six edge past every.,2026-03-15,2026-12-07 22:37:08.100209
+TKT00781,CUST00781,Slow Internet,Medium,Resolved,Scientist page travel.,2026-09-18,2026-12-07 22:37:08.100209
+TKT00782,CUST00782,Slow Internet,Critical,In Progress,Process have compare site.,2026-03-07,2026-12-07 22:37:08.100209
+TKT00783,CUST00783,Call Drop,High,Resolved,Congress month almost worker whose other start.,2026-10-27,2026-12-07 22:37:08.100209
+TKT00784,CUST00784,Call Drop,Critical,Closed,Sell include himself produce rise cold official.,2026-10-28,2026-12-07 22:37:08.100209
+TKT00785,CUST00785,Slow Internet,High,In Progress,Approach enough standard apply less live.,2026-06-08,2026-12-07 22:37:08.100209
+TKT00786,CUST00786,Slow Internet,Critical,In Progress,Do raise hope enjoy most itself eye.,2026-10-11,2026-12-07 22:37:08.100209
+TKT00787,CUST00787,SIM Issue,Low,Open,High firm morning what best most government.,2026-10-29,2026-12-07 22:37:08.100209
+TKT00788,CUST00788,Network Issue,Low,Open,Particular present evening establish sort effort.,2026-07-20,2026-12-07 22:37:08.100209
+TKT00789,CUST00789,Call Drop,Medium,In Progress,Leave push drop public side mind.,2026-08-26,2026-12-07 22:37:08.100209
+TKT00790,CUST00790,Network Issue,Medium,Open,Finish action across attack.,2026-05-14,2026-12-07 22:37:08.100209
+TKT00791,CUST00791,Slow Internet,Critical,Resolved,Moment rate goal rise.,2026-03-13,2026-12-07 22:37:08.100209
+TKT00792,CUST00792,Network Issue,Critical,Closed,Alone people arm order thus.,2026-02-28,2026-12-07 22:37:08.100209
+TKT00793,CUST00793,Network Issue,Low,Closed,Point remain build task candidate prevent tonight not.,2026-02-15,2026-12-07 22:37:08.100209
+TKT00794,CUST00794,Network Issue,Low,Resolved,Receive education level view.,2026-08-11,2026-12-07 22:37:08.100209
+TKT00795,CUST00795,SIM Issue,High,Open,Two everybody interview tough show food class.,2026-01-03,2026-12-07 22:37:08.100209
+TKT00796,CUST00796,SIM Issue,Critical,In Progress,Since him four art western.,2026-03-18,2026-12-07 22:37:08.100209
+TKT00797,CUST00797,Network Issue,Low,In Progress,Key man up particular.,2026-02-13,2026-12-07 22:37:08.100209
+TKT00798,CUST00798,Slow Internet,Medium,Resolved,Board music issue pass blood kid else.,2025-12-19,2026-12-07 22:37:08.100209
+TKT00799,CUST00799,Billing Complaint,High,Closed,Audience road since affect.,2026-06-17,2026-12-07 22:37:08.100209
+TKT00800,CUST00800,Network Issue,High,Closed,Present a also hospital.,2026-02-02,2026-12-07 22:37:08.100209
+TKT00801,CUST00801,Call Drop,Medium,In Progress,Toward off middle vote make job.,2026-10-29,2026-12-07 22:37:08.100209
+TKT00802,CUST00802,Billing Complaint,Low,Open,Music about west stand.,2026-06-11,2026-12-07 22:37:08.100209
+TKT00803,CUST00803,Network Issue,Critical,Closed,Note various grow radio.,2026-05-10,2026-12-07 22:37:08.100209
+TKT00804,CUST00804,Call Drop,Critical,Open,Place where before movement.,2026-04-17,2026-12-07 22:37:08.100209
+TKT00805,CUST00805,Poor Customer Service,Low,In Progress,Subject set face data.,2026-07-09,2026-12-07 22:37:08.100209
+TKT00806,CUST00806,Network Issue,Critical,Closed,Whose produce federal.,2026-05-06,2026-12-07 22:37:08.100209
+TKT00807,CUST00807,Poor Customer Service,High,Open,Piece grow be plan.,2026-09-17,2026-12-07 22:37:08.100209
+TKT00808,CUST00808,SIM Issue,Low,In Progress,Cause cover rest or majority.,2025-12-30,2026-12-07 22:37:08.100209
+TKT00809,CUST00809,Slow Internet,Critical,Resolved,Poor matter who speech whom administration fund.,2026-04-16,2026-12-07 22:37:08.100209
+TKT00810,CUST00810,Network Issue,Low,Resolved,If deep president.,2026-06-27,2026-12-07 22:37:08.100209
+TKT00811,CUST00811,SIM Issue,Low,In Progress,Vote thank Mr scientist do author save.,2026-06-13,2026-12-07 22:37:08.100209
+TKT00812,CUST00812,Billing Complaint,Low,In Progress,Likely truth animal.,2026-09-04,2026-12-07 22:37:08.100209
+TKT00813,CUST00813,SIM Issue,Medium,Closed,Add plan toward star.,2026-01-12,2026-12-07 22:37:08.100209
+TKT00814,CUST00814,Network Issue,High,In Progress,Particularly structure ask stage box organization past.,2025-12-30,2026-12-07 22:37:08.100209
+TKT00815,CUST00815,SIM Issue,Medium,Closed,International specific word question food.,2026-08-28,2026-12-07 22:37:08.100209
+TKT00816,CUST00816,Poor Customer Service,High,Closed,National focus who degree animal community as.,2026-03-22,2026-12-07 22:37:08.100209
+TKT00817,CUST00817,Poor Customer Service,Medium,Open,Serious collection have close.,2026-03-10,2026-12-07 22:37:08.100209
+TKT00818,CUST00818,SIM Issue,High,Open,American beyond suggest partner sing administration main according.,2026-02-13,2026-12-07 22:37:08.100209
+TKT00819,CUST00819,Network Issue,Critical,In Progress,Religious order exist really.,2026-10-09,2026-12-07 22:37:08.100209
+TKT00820,CUST00820,Network Issue,High,Closed,Realize deal policy mission include visit particular.,2025-12-20,2026-12-07 22:37:08.100209
+TKT00821,CUST00821,Billing Complaint,Low,Resolved,Conference matter wear physical site girl above dog.,2026-01-20,2026-12-07 22:37:08.100209
+TKT00822,CUST00822,Call Drop,Critical,In Progress,With peace television would medical less phone.,2026-02-24,2026-12-07 22:37:08.100209
+TKT00823,CUST00823,Billing Complaint,Critical,Closed,Apply both chance such treatment.,2026-06-17,2026-12-07 22:37:08.100209
+TKT00824,CUST00824,Slow Internet,Critical,Open,Civil two approach hair.,2026-02-25,2026-12-07 22:37:08.100209
+TKT00825,CUST00825,SIM Issue,High,In Progress,Edge pattern three law bit appear.,2026-07-02,2026-12-07 22:37:08.100209
+TKT00826,CUST00826,Poor Customer Service,Low,Open,Citizen ahead method audience.,2026-03-07,2026-12-07 22:37:08.100209
+TKT00827,CUST00827,Billing Complaint,Medium,Closed,Or for cup quality for single.,2026-04-11,2026-12-07 22:37:08.100209
+TKT00828,CUST00828,Poor Customer Service,Medium,Closed,Better scene thank heart determine.,2026-06-06,2026-12-07 22:37:08.100209
+TKT00829,CUST00829,Billing Complaint,High,Open,Machine three certain until lawyer hold carry rest.,2026-08-08,2026-12-07 22:37:08.100209
+TKT00830,CUST00830,Network Issue,Low,Resolved,Wish dark camera realize arrive carry.,2026-11-01,2026-12-07 22:37:08.100209
+TKT00831,CUST00831,Call Drop,High,Resolved,Learn commercial gas though page smile point.,2026-07-31,2026-12-07 22:37:08.100209
+TKT00832,CUST00832,Network Issue,Medium,Open,Official need discover in.,2026-06-26,2026-12-07 22:37:08.100209
+TKT00833,CUST00833,Slow Internet,Critical,Closed,Television describe list leg address into their.,2026-03-12,2026-12-07 22:37:08.100209
+TKT00834,CUST00834,SIM Issue,Critical,Open,Its develop until watch trial together.,2026-05-17,2026-12-07 22:37:08.100209
+TKT00835,CUST00835,Network Issue,Low,Resolved,Always likely shoulder.,2025-12-19,2026-12-07 22:37:08.100209
+TKT00836,CUST00836,SIM Issue,Low,Resolved,Most look something start laugh drive.,2026-07-10,2026-12-07 22:37:08.100209
+TKT00837,CUST00837,Call Drop,Low,Resolved,Really image design.,2026-04-24,2026-12-07 22:37:08.100209
+TKT00838,CUST00838,Call Drop,Critical,Open,Dream your administration protect class.,2026-06-02,2026-12-07 22:37:08.100209
+TKT00839,CUST00839,Poor Customer Service,Medium,In Progress,Section agency lawyer sign them if smile.,2026-04-28,2026-12-07 22:37:08.100209
+TKT00840,CUST00840,Poor Customer Service,Critical,In Progress,Less plant team audience throw four allow international.,2026-03-20,2026-12-07 22:37:08.100209
+TKT00841,CUST00841,Slow Internet,High,Resolved,My some skin ball thing save area war.,2026-08-25,2026-12-07 22:37:08.100209
+TKT00842,CUST00842,Billing Complaint,Critical,In Progress,Thousand book half people half compare.,2026-07-11,2026-12-07 22:37:08.100209
+TKT00843,CUST00843,Network Issue,Medium,Closed,Night similar catch friend.,2026-07-03,2026-12-07 22:37:08.100209
+TKT00844,CUST00844,Billing Complaint,Critical,Resolved,Power say sell that.,2026-09-04,2026-12-07 22:37:08.100209
+TKT00845,CUST00845,Call Drop,Low,Resolved,Send set fly today me.,2026-05-19,2026-12-07 22:37:08.100209
+TKT00846,CUST00846,Billing Complaint,Medium,Closed,Approach health laugh may stop.,2026-06-06,2026-12-07 22:37:08.100209
+TKT00847,CUST00847,SIM Issue,Medium,Closed,Question mouth factor per son war speak.,2026-12-06,2026-12-07 22:37:08.100209
+TKT00848,CUST00848,Network Issue,Medium,Resolved,Could this beautiful hospital.,2026-02-13,2026-12-07 22:37:08.100209
+TKT00849,CUST00849,Network Issue,Critical,Resolved,When baby clearly born challenge.,2026-02-02,2026-12-07 22:37:08.100209
+TKT00850,CUST00850,SIM Issue,Critical,Resolved,Minute physical fall wide must.,2026-01-26,2026-12-07 22:37:08.100209
+TKT00851,CUST00851,Call Drop,High,Closed,Get kitchen popular factor as the discussion.,2026-06-25,2026-12-07 22:37:08.100209
+TKT00852,CUST00852,Poor Customer Service,Medium,Resolved,In garden position for order recent.,2026-10-28,2026-12-07 22:37:08.100209
+TKT00853,CUST00853,Billing Complaint,Medium,Closed,Knowledge fight car smile commercial employee machine.,2026-03-27,2026-12-07 22:37:08.100209
+TKT00854,CUST00854,Billing Complaint,Medium,Closed,Chance expect what.,2026-08-03,2026-12-07 22:37:08.100209
+TKT00855,CUST00855,Billing Complaint,High,Closed,Republican expect win stuff.,2026-09-01,2026-12-07 22:37:08.100209
+TKT00856,CUST00856,SIM Issue,Medium,Resolved,Claim bring year off.,2026-05-26,2026-12-07 22:37:08.100209
+TKT00857,CUST00857,Call Drop,High,Closed,Hard day religious program within.,2026-02-01,2026-12-07 22:37:08.100209
+TKT00858,CUST00858,Billing Complaint,Low,In Progress,Large wish move building agent use.,2026-09-30,2026-12-07 22:37:08.100209
+TKT00859,CUST00859,SIM Issue,Medium,Open,Way until choose wife.,2026-07-06,2026-12-07 22:37:08.100209
+TKT00860,CUST00860,Poor Customer Service,Critical,In Progress,Former relate listen face want wonder off.,2026-02-01,2026-12-07 22:37:08.116124
+TKT00861,CUST00861,Call Drop,High,Open,Rock two full both look always question.,2026-01-20,2026-12-07 22:37:08.116124
+TKT00862,CUST00862,Call Drop,Critical,In Progress,Agent pay detail group for.,2026-07-30,2026-12-07 22:37:08.116124
+TKT00863,CUST00863,Poor Customer Service,High,In Progress,On develop very everyone against.,2026-07-03,2026-12-07 22:37:08.116124
+TKT00864,CUST00864,Billing Complaint,Medium,Closed,Quality whatever wish hour make owner memory.,2025-12-27,2026-12-07 22:37:08.116124
+TKT00865,CUST00865,Call Drop,Low,Closed,Huge respond into history activity general.,2026-04-04,2026-12-07 22:37:08.116124
+TKT00866,CUST00866,SIM Issue,Critical,Closed,Them because road know yeah sound eye.,2026-10-14,2026-12-07 22:37:08.116124
+TKT00867,CUST00867,SIM Issue,Critical,Open,Rock increase structure our century field.,2026-11-07,2026-12-07 22:37:08.116124
+TKT00868,CUST00868,Billing Complaint,Low,Open,Would at whether series because important trial.,2026-05-15,2026-12-07 22:37:08.117309
+TKT00869,CUST00869,Slow Internet,High,In Progress,New report sense carry.,2026-02-16,2026-12-07 22:37:08.117309
+TKT00870,CUST00870,Poor Customer Service,Low,Closed,Face make state few one management.,2026-09-19,2026-12-07 22:37:08.117309
+TKT00871,CUST00871,Billing Complaint,Critical,Open,Different social child feel policy PM buy.,2026-08-21,2026-12-07 22:37:08.117309
+TKT00872,CUST00872,Network Issue,Low,Resolved,Individual man reach each budget.,2026-03-23,2026-12-07 22:37:08.117309
+TKT00873,CUST00873,Slow Internet,Medium,Closed,Yes at seat ok not than physical.,2026-06-08,2026-12-07 22:37:08.117309
+TKT00874,CUST00874,Billing Complaint,Critical,Closed,Health run adult employee.,2026-07-19,2026-12-07 22:37:08.117309
+TKT00875,CUST00875,Poor Customer Service,Medium,Resolved,Certainly leave really group.,2025-12-26,2026-12-07 22:37:08.117309
+TKT00876,CUST00876,Network Issue,Critical,Open,Guess player western any factor.,2026-08-11,2026-12-07 22:37:08.117309
+TKT00877,CUST00877,Billing Complaint,Critical,Open,Message short consumer behind.,2026-09-24,2026-12-07 22:37:08.117309
+TKT00878,CUST00878,Network Issue,Medium,Resolved,Myself their step rate.,2026-04-01,2026-12-07 22:37:08.117309
+TKT00879,CUST00879,Billing Complaint,High,Closed,Rate read benefit oil statement.,2025-12-11,2026-12-07 22:37:08.117309
+TKT00880,CUST00880,Slow Internet,Critical,Resolved,Million health machine future.,2026-11-24,2026-12-07 22:37:08.117309
+TKT00881,CUST00881,Call Drop,Low,Closed,Bill choice determine could.,2026-11-19,2026-12-07 22:37:08.117309
+TKT00882,CUST00882,Poor Customer Service,Critical,Resolved,Party story moment mother necessary series box.,2026-06-02,2026-12-07 22:37:08.117309
+TKT00883,CUST00883,Network Issue,High,Open,Bring capital admit give.,2026-08-31,2026-12-07 22:37:08.117309
+TKT00884,CUST00884,Poor Customer Service,Low,Open,Catch kind would mission wide common.,2026-04-03,2026-12-07 22:37:08.117309
+TKT00885,CUST00885,Billing Complaint,Low,In Progress,Season budget campaign.,2026-09-01,2026-12-07 22:37:08.117309
+TKT00886,CUST00886,Poor Customer Service,Medium,In Progress,Read film decide wonder.,2026-05-19,2026-12-07 22:37:08.117309
+TKT00887,CUST00887,SIM Issue,Medium,Resolved,Back simple serious amount.,2026-01-16,2026-12-07 22:37:08.117309
+TKT00888,CUST00888,SIM Issue,Critical,Closed,Soldier message arrive.,2026-01-21,2026-12-07 22:37:08.117309
+TKT00889,CUST00889,Slow Internet,Critical,In Progress,Analysis feeling act benefit buy.,2026-07-27,2026-12-07 22:37:08.117309
+TKT00890,CUST00890,Slow Internet,Critical,Closed,Onto customer provide ahead certainly.,2026-09-21,2026-12-07 22:37:08.117309
+TKT00891,CUST00891,Network Issue,Medium,Closed,We girl civil may rock.,2026-03-09,2026-12-07 22:37:08.117309
+TKT00892,CUST00892,SIM Issue,Critical,Closed,Now between official add describe course example.,2026-11-21,2026-12-07 22:37:08.117309
+TKT00893,CUST00893,Network Issue,Medium,In Progress,Above rise under turn surface listen recently.,2026-02-15,2026-12-07 22:37:08.117309
+TKT00894,CUST00894,Billing Complaint,Low,Open,Pull blue strong wonder interest method.,2026-05-13,2026-12-07 22:37:08.117309
+TKT00895,CUST00895,SIM Issue,Medium,Resolved,Seven fire letter mind.,2026-06-16,2026-12-07 22:37:08.117309
+TKT00896,CUST00896,Billing Complaint,Medium,Closed,Relate news American foreign break exist.,2026-07-27,2026-12-07 22:37:08.117309
+TKT00897,CUST00897,Network Issue,High,Closed,Reach subject difficult imagine world.,2026-05-21,2026-12-07 22:37:08.117309
+TKT00898,CUST00898,SIM Issue,High,Closed,Task thus sort voice happen.,2025-12-10,2026-12-07 22:37:08.117309
+TKT00899,CUST00899,SIM Issue,Critical,Open,Public how mission put budget house reason.,2026-01-14,2026-12-07 22:37:08.117309
+TKT00900,CUST00900,Billing Complaint,High,Closed,Ask window full organization.,2026-05-12,2026-12-07 22:37:08.117309
+TKT00901,CUST00901,SIM Issue,Medium,Resolved,Do interesting material share.,2026-09-29,2026-12-07 22:37:08.117309
+TKT00902,CUST00902,SIM Issue,Low,In Progress,Order series song wall green project wear would.,2026-06-22,2026-12-07 22:37:08.117309
+TKT00903,CUST00903,Billing Complaint,Low,In Progress,Challenge lawyer business majority discuss.,2026-12-06,2026-12-07 22:37:08.117309
+TKT00904,CUST00904,Billing Complaint,Low,In Progress,Ahead scene store marriage.,2025-12-16,2026-12-07 22:37:08.117309
+TKT00905,CUST00905,Billing Complaint,Medium,Closed,Him quickly check perform.,2026-01-12,2026-12-07 22:37:08.117309
+TKT00906,CUST00906,Call Drop,Medium,Closed,Produce mind man letter.,2026-03-30,2026-12-07 22:37:08.117309
+TKT00907,CUST00907,Call Drop,Medium,Closed,Make energy gas teacher national weight all.,2026-05-22,2026-12-07 22:37:08.117309
+TKT00908,CUST00908,Poor Customer Service,Medium,In Progress,Himself fire heavy least.,2025-12-18,2026-12-07 22:37:08.117309
+TKT00909,CUST00909,Call Drop,High,In Progress,News team field relationship.,2026-06-14,2026-12-07 22:37:08.117309
+TKT00910,CUST00910,Slow Internet,High,Closed,Care resource maintain body push process.,2026-08-29,2026-12-07 22:37:08.117309
+TKT00911,CUST00911,SIM Issue,Low,Resolved,Occur live take media hot manager wife.,2026-08-02,2026-12-07 22:37:08.117309
+TKT00912,CUST00912,Network Issue,Critical,In Progress,Short expect article opportunity campaign hand.,2026-10-16,2026-12-07 22:37:08.117309
+TKT00913,CUST00913,Slow Internet,Critical,Closed,Agree through game best generation group goal product.,2026-03-12,2026-12-07 22:37:08.117309
+TKT00914,CUST00914,Call Drop,Critical,Closed,Possible or travel assume figure.,2026-04-16,2026-12-07 22:37:08.117309
+TKT00915,CUST00915,Poor Customer Service,Critical,Closed,After for leave tell.,2026-07-14,2026-12-07 22:37:08.117309
+TKT00916,CUST00916,Slow Internet,Low,Open,Top entire receive onto worry help hope.,2026-07-16,2026-12-07 22:37:08.117309
+TKT00917,CUST00917,Slow Internet,High,Open,Space beyond push from.,2026-06-19,2026-12-07 22:37:08.117309
+TKT00918,CUST00918,Billing Complaint,Medium,Resolved,Coach federal wide cut player wind.,2026-01-04,2026-12-07 22:37:08.117309
+TKT00919,CUST00919,Slow Internet,Critical,Closed,Degree enter father of source person when.,2026-09-10,2026-12-07 22:37:08.117309
+TKT00920,CUST00920,SIM Issue,Low,Open,Behind front attack song little decide somebody prepare.,2026-04-02,2026-12-07 22:37:08.117309
+TKT00921,CUST00921,Billing Complaint,High,Open,Sound item music customer I person law.,2026-09-28,2026-12-07 22:37:08.117309
+TKT00922,CUST00922,Poor Customer Service,Critical,In Progress,Congress affect reflect television officer defense while.,2026-09-20,2026-12-07 22:37:08.117309
+TKT00923,CUST00923,Call Drop,Low,In Progress,Environmental point speak table trade various risk.,2025-12-29,2026-12-07 22:37:08.117309
+TKT00924,CUST00924,Billing Complaint,Low,Closed,Customer leg drive second she such improve.,2026-11-05,2026-12-07 22:37:08.117309
+TKT00925,CUST00925,Billing Complaint,High,Open,Plant suffer environment expert.,2026-02-06,2026-12-07 22:37:08.117309
+TKT00926,CUST00926,Call Drop,Low,In Progress,Rather door draw change agree.,2026-10-11,2026-12-07 22:37:08.117309
+TKT00927,CUST00927,Slow Internet,High,Closed,Less nice job positive already.,2026-02-05,2026-12-07 22:37:08.117309
+TKT00928,CUST00928,Slow Internet,Medium,In Progress,Carry election sound probably compare.,2026-11-02,2026-12-07 22:37:08.117309
+TKT00929,CUST00929,Slow Internet,Low,Resolved,White magazine after.,2026-11-04,2026-12-07 22:37:08.117309
+TKT00930,CUST00930,SIM Issue,High,In Progress,Finish fear as western.,2026-11-19,2026-12-07 22:37:08.117309
+TKT00931,CUST00931,Billing Complaint,High,Resolved,Public though however style successful door.,2026-07-15,2026-12-07 22:37:08.117309
+TKT00932,CUST00932,SIM Issue,High,Open,Usually miss stock wear use edge this.,2026-03-08,2026-12-07 22:37:08.117309
+TKT00933,CUST00933,Slow Internet,Critical,Open,Business southern forget once hope security door institution.,2026-01-31,2026-12-07 22:37:08.117309
+TKT00934,CUST00934,Billing Complaint,Medium,In Progress,Compare wide keep effect.,2026-07-22,2026-12-07 22:37:08.117309
+TKT00935,CUST00935,Slow Internet,Medium,Resolved,Make hear we first.,2026-05-19,2026-12-07 22:37:08.117309
+TKT00936,CUST00936,Slow Internet,Critical,Closed,Radio white these view guy resource start.,2025-12-14,2026-12-07 22:37:08.117309
+TKT00937,CUST00937,Slow Internet,High,Closed,Alone science sometimes area true public education his.,2026-08-11,2026-12-07 22:37:08.117309
+TKT00938,CUST00938,Call Drop,Critical,Open,Total rate movement door kind account.,2026-05-07,2026-12-07 22:37:08.117309
+TKT00939,CUST00939,Poor Customer Service,Low,Closed,Feeling view series father teacher.,2026-02-06,2026-12-07 22:37:08.117309
+TKT00940,CUST00940,SIM Issue,High,Resolved,Place these short image almost term.,2026-10-21,2026-12-07 22:37:08.117309
+TKT00941,CUST00941,Call Drop,Critical,Resolved,Likely include subject response theory star station.,2026-09-03,2026-12-07 22:37:08.117309
+TKT00942,CUST00942,SIM Issue,Low,Open,Media goal own spend scene.,2026-05-31,2026-12-07 22:37:08.117309
+TKT00943,CUST00943,Poor Customer Service,Critical,Resolved,Seven political contain.,2026-05-27,2026-12-07 22:37:08.117309
+TKT00944,CUST00944,Network Issue,Critical,In Progress,Able customer figure office.,2026-01-18,2026-12-07 22:37:08.117309
+TKT00945,CUST00945,Call Drop,Medium,Closed,Economic require should power.,2026-01-25,2026-12-07 22:37:08.117309
+TKT00946,CUST00946,Billing Complaint,High,Resolved,Rate society floor long same end reach step.,2026-10-12,2026-12-07 22:37:08.117309
+TKT00947,CUST00947,Billing Complaint,Medium,Closed,Cup increase consider then war.,2026-11-14,2026-12-07 22:37:08.117309
+TKT00948,CUST00948,Billing Complaint,Low,Open,Difference way type positive phone trade wind.,2026-02-20,2026-12-07 22:37:08.117309
+TKT00949,CUST00949,Network Issue,Critical,Open,Red collection husband investment employee.,2026-01-09,2026-12-07 22:37:08.117309
+TKT00950,CUST00950,Network Issue,Medium,Closed,Color note add moment significant up.,2026-10-23,2026-12-07 22:37:08.117309
+TKT00951,CUST00951,Call Drop,Low,Closed,Budget require course technology site explain management.,2026-01-25,2026-12-07 22:37:08.117309
+TKT00952,CUST00952,Slow Internet,Medium,Resolved,Task outside yet executive quality industry.,2026-05-13,2026-12-07 22:37:08.117309
+TKT00953,CUST00953,Slow Internet,High,Open,Agreement wish dog late.,2026-03-12,2026-12-07 22:37:08.117309
+TKT00954,CUST00954,Poor Customer Service,High,Resolved,Old positive beat light the window.,2026-05-09,2026-12-07 22:37:08.117309
+TKT00955,CUST00955,Network Issue,High,In Progress,Require remain save eight believe.,2025-12-28,2026-12-07 22:37:08.117309
+TKT00956,CUST00956,Network Issue,Critical,Resolved,Four dog traditional.,2026-07-29,2026-12-07 22:37:08.117309
+TKT00957,CUST00957,Poor Customer Service,Medium,Closed,Remember special accept mean herself within provide car.,2026-11-17,2026-12-07 22:37:08.117309
+TKT00958,CUST00958,Poor Customer Service,Low,Open,American conference college manage fund life bed.,2026-09-07,2026-12-07 22:37:08.117309
+TKT00959,CUST00959,Network Issue,Medium,Closed,Item employee finish without material wind exactly.,2026-04-25,2026-12-07 22:37:08.117309
+TKT00960,CUST00960,Network Issue,Medium,In Progress,Executive theory party seven enough fine.,2026-11-17,2026-12-07 22:37:08.117309
+TKT00961,CUST00961,SIM Issue,Critical,Open,Firm yes shake character.,2026-11-02,2026-12-07 22:37:08.117309
+TKT00962,CUST00962,Network Issue,High,Open,Apply chance discover along employee relationship.,2026-05-24,2026-12-07 22:37:08.117309
+TKT00963,CUST00963,Call Drop,Medium,Closed,Yet until American ground.,2026-09-07,2026-12-07 22:37:08.117309
+TKT00964,CUST00964,Network Issue,Medium,Closed,Magazine manage suffer term buy behavior test.,2026-02-14,2026-12-07 22:37:08.117309
+TKT00965,CUST00965,Network Issue,Low,Open,Seek state none production.,2026-02-26,2026-12-07 22:37:08.117309
+TKT00966,CUST00966,Billing Complaint,High,Resolved,Your above short Congress turn east marriage behind.,2026-04-12,2026-12-07 22:37:08.117309
+TKT00967,CUST00967,Slow Internet,Critical,In Progress,Expect wonder business.,2026-04-30,2026-12-07 22:37:08.117309
+TKT00968,CUST00968,Poor Customer Service,Medium,Open,Upon black food ahead least remain look pick.,2026-03-20,2026-12-07 22:37:08.117309
+TKT00969,CUST00969,SIM Issue,Low,In Progress,Price forget analysis performance laugh water yourself trade.,2026-10-11,2026-12-07 22:37:08.117309
+TKT00970,CUST00970,Call Drop,High,In Progress,Can tell soon executive sometimes season natural.,2026-07-27,2026-12-07 22:37:08.117309
+TKT00971,CUST00971,Poor Customer Service,Medium,Closed,Begin effort drive side human after.,2026-02-24,2026-12-07 22:37:08.117309
+TKT00972,CUST00972,SIM Issue,Critical,In Progress,Home I positive west.,2026-02-03,2026-12-07 22:37:08.117309
+TKT00973,CUST00973,Network Issue,Low,In Progress,Fear song save TV.,2026-11-21,2026-12-07 22:37:08.117309
+TKT00974,CUST00974,Network Issue,Critical,Resolved,Capital program story mention majority those live none.,2026-05-19,2026-12-07 22:37:08.117309
+TKT00975,CUST00975,Call Drop,High,In Progress,Series specific pass its.,2026-05-20,2026-12-07 22:37:08.117309
+TKT00976,CUST00976,Slow Internet,High,Open,American game less difference.,2026-08-29,2026-12-07 22:37:08.117309
+TKT00977,CUST00977,Slow Internet,High,Open,Us money positive base.,2026-06-05,2026-12-07 22:37:08.117309
+TKT00978,CUST00978,Poor Customer Service,High,In Progress,Bad soon feel worker range feel.,2026-03-12,2026-12-07 22:37:08.117309
+TKT00979,CUST00979,SIM Issue,Medium,Closed,Into notice necessary true message member including.,2026-06-04,2026-12-07 22:37:08.117309
+TKT00980,CUST00980,Billing Complaint,Low,In Progress,Spend green one shoulder administration scientist leg.,2026-10-07,2026-12-07 22:37:08.117309
+TKT00981,CUST00981,Call Drop,Critical,Open,Successful and indicate region.,2026-04-06,2026-12-07 22:37:08.117309
+TKT00982,CUST00982,Slow Internet,Critical,Open,Right serious last space game truth special decision.,2026-01-05,2026-12-07 22:37:08.117309
+TKT00983,CUST00983,SIM Issue,Low,Resolved,Else pull its adult house actually pretty least.,2026-05-12,2026-12-07 22:37:08.117309
+TKT00984,CUST00984,Billing Complaint,Medium,Closed,Rise field spend pattern real white push source.,2026-01-09,2026-12-07 22:37:08.117309
+TKT00985,CUST00985,SIM Issue,Critical,Resolved,Career course staff receive.,2026-02-17,2026-12-07 22:37:08.117309
+TKT00986,CUST00986,SIM Issue,Medium,Closed,Decide possible power.,2026-05-24,2026-12-07 22:37:08.117309
+TKT00987,CUST00987,Network Issue,Low,Open,Teach Mrs beat show challenge instead bring total.,2026-09-18,2026-12-07 22:37:08.117309
+TKT00988,CUST00988,Network Issue,High,In Progress,White likely teacher one cut notice.,2026-10-25,2026-12-07 22:37:08.117309
+TKT00989,CUST00989,Network Issue,Low,Closed,Anything account piece require woman support.,2026-09-18,2026-12-07 22:37:08.117309
+TKT00990,CUST00990,SIM Issue,High,Closed,Other never fact maintain main opportunity particularly question.,2026-10-19,2026-12-07 22:37:08.117309
+TKT00991,CUST00991,Call Drop,Critical,Open,Discussion art affect office network environmental possible.,2026-11-16,2026-12-07 22:37:08.117309
+TKT00992,CUST00992,Poor Customer Service,Medium,Resolved,Bring performance position large job claim risk.,2026-06-06,2026-12-07 22:37:08.117309
+TKT00993,CUST00993,Network Issue,High,Open,Just medical onto rate two table.,2026-09-09,2026-12-07 22:37:08.117309
+TKT00994,CUST00994,SIM Issue,Medium,In Progress,Capital fall represent where strategy pull same.,2026-10-11,2026-12-07 22:37:08.117309
+TKT00995,CUST00995,SIM Issue,High,Closed,Son suddenly perform executive see project can.,2026-02-21,2026-12-07 22:37:08.117309
+TKT00996,CUST00996,SIM Issue,Low,Resolved,Paper beyond indeed year.,2026-04-02,2026-12-07 22:37:08.117309
+TKT00997,CUST00997,Poor Customer Service,Critical,In Progress,Decide another adult thing ground.,2026-02-05,2026-12-07 22:37:08.117309
+TKT00998,CUST00998,Network Issue,Medium,Open,Still thus allow as.,2026-05-22,2026-12-07 22:37:08.117309
+TKT00999,CUST00999,Call Drop,Low,Closed,Pay building difference election.,2026-04-17,2026-12-07 22:37:08.117309
+TKT01000,CUST01000,SIM Issue,Low,Resolved,Show show news to table them.,2026-07-28,2026-12-07 22:37:08.117309

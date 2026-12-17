@@ -1,0 +1,53 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# AWS credentials
+.aws/
+credentials
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+# Generated data lake outputs
+data_lake/
+
+# Temporary test datasets and pipeline outputs
+datasets/test_data/
+
+# Spark-generated files
+_SUCCESS
+*.crc
+
+# Runtime ingestion state
+ingestion/batch_control.csv
+ingestion/watermark.json

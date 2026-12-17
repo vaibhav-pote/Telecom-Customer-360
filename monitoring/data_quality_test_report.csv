@@ -1,0 +1,7 @@
+run_timestamp,test_name,status,duration_seconds,return_code
+2026-12-15 17:46:38,test_customer_data_quality.py,PASS,25.32,0
+2026-12-15 17:46:38,test_subscription_referential_integrity.py,PASS,25.57,0
+2026-12-15 17:46:38,test_subscription_primary_key.py,PASS,25.08,0
+2026-12-15 17:46:38,test_billing_primary_key.py,PASS,25.38,0
+2026-12-15 17:46:38,test_usage_primary_key.py,PASS,26.21,0
+2026-12-15 17:46:38,test_support_primary_key.py,PASS,28.58,0
