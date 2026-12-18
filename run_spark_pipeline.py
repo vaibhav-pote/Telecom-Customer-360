@@ -6,12 +6,19 @@ from pathlib import Path
 from datetime import datetime
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-BUCKET = "s3://telecom-c360-lake-4827"
+BUCKET_NAME = os.getenv("TELECOM_S3_BUCKET", "").strip()
 
-# Use the Python interpreter from the active virtual environment.
+if not BUCKET_NAME:
+    raise ValueError(
+        "TELECOM_S3_BUCKET environment variable is not configured."
+    )
+
+BUCKET = f"s3://{BUCKET_NAME}"
+
+# Use the Python interpreter from the active virtual environment
 PYTHON = sys.executable
 
-# Configure PySpark to use the active Python interpreter.
+# Configure PySpark
 os.environ["PYSPARK_PYTHON"] = PYTHON
 os.environ["PYSPARK_DRIVER_PYTHON"] = PYTHON
 
@@ -49,22 +56,44 @@ def run_python_script(script_name):
     log(f"COMPLETED: {script_name}")
 
 
+
 def upload_csv(local_folder, s3_folder):
     local_path = PROJECT_ROOT / local_folder
 
-    if not local_path.exists():
-        raise FileNotFoundError(f"Output folder not found: {local_path}")
+    # Validate output directory
+    if not local_path.is_dir():
+        raise FileNotFoundError(
+            f"Output folder not found: {local_path}"
+        )
+
+    # Verify Spark output files
+    csv_files = list(local_path.glob("part-*.csv"))
+
+    if not csv_files:
+        raise ValueError(
+            f"No Spark CSV output files found: {local_path}"
+        )
 
     log(f"Uploading {local_folder} to S3")
+    log(f"Local CSV files found: {len(csv_files)}")
+
+    command = [
+        "aws", "s3", "sync",
+        str(local_path),
+        f"{BUCKET}/{s3_folder}/",
+        "--exclude", "*",
+        "--include", "part-*.csv"
+    ]
+
+    # Remove stale files only from snapshot layers
+    if s3_folder.startswith(("silver/", "gold/")):
+        command.append("--delete")
+        log("Snapshot replacement enabled")
+    else:
+        log("Historical file retention enabled")
 
     subprocess.run(
-        [
-            "aws", "s3", "sync",
-            str(local_path),
-            f"{BUCKET}/{s3_folder}/",
-            "--exclude", "*",
-            "--include", "part-*.csv"
-        ],
+        command,
         cwd=PROJECT_ROOT,
         check=True
     )
@@ -105,7 +134,7 @@ def main():
         # Stage 3: Churn Analysis
         run_python_script("glue_jobs/churn_analysis_spark.py")
 
-        # Upload all Gold outputs
+        # Upload Gold outputs
         for dataset in [
             "customer_360",
             "churn_by_country",
@@ -122,7 +151,7 @@ def main():
 
     except Exception as error:
         log("=" * 60)
-        log(f"PIPELINE STATUS: FAILED")
+        log("PIPELINE STATUS: FAILED")
         log(f"ERROR: {error}")
         log("=" * 60)
 
